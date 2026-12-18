@@ -253,3 +253,4 @@ The intended outcome is an open research framework in which intelligence respons
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
 *Repository preparation note: companion documents and figure links follow the fixed v0.1.0 repository plan. They are forward references until the corresponding assets are generated.*
+
