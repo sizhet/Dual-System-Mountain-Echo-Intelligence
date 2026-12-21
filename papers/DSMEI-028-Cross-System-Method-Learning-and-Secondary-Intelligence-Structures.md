@@ -62,9 +62,9 @@ Method generation, execution, and verification remain distinguishable at every l
 
 For engineering discussion, define a candidate structure as
 
-\[
+$$
 S=(r,I,O,M,L,V,K,H),
-\]
+$$
 
 where r is the responsibility descriptor, I and O are typed input and output contracts, M is the method family, L is localization and dispatch intelligence, V is the qualification and verification interface, K is the Control Plane and governance metadata, and H is versioned history, evidence, and residuals.
 
@@ -151,9 +151,9 @@ A candidate may stop at any stage. A successful experiment does not automaticall
 
 For a declared evaluation horizon, let the estimated net value of separating a responsibility be
 
-\[
+$$
 \Delta U = N(B_{task}+C_{old}-C_{new})-C_{build}-C_{maintain}-C_{risk}.
-\]
+$$
 
 N is expected qualified reuse, B_task is incremental task benefit expressed in the same utility units as costs, C_old and C_new are comparable per-use costs, and the remaining terms represent construction, maintenance, and residual risk. If benefit cannot be credibly monetized or converted to a common utility scale, use separate quality and cost constraints rather than forcing a scalar score.
 

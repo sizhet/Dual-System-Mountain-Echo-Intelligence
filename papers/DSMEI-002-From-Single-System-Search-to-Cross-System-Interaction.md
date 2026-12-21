@@ -51,9 +51,9 @@ Minimal does not mean zero implementation cost, nor does it assert a mathematica
 
 Let a system be represented abstractly as
 
-\[
+$$
 S_i=(X_i,P_i,T_i,M_i,H_i,K_i),
-\]
+$$
 
 where $X_i$ denotes local subjects and resources, $P_i$ localization perspectives, $T_i$ differential or other localization structures, $M_i$ available methods, $H_i$ retained experience, and $K_i$ local control policies. This is a conceptual interface model, not a mandatory internal data representation.
 
@@ -67,28 +67,28 @@ Independence does not imply isolation. Systems can share standards, mappings, an
 
 A seed $s_t$ may arise from a behavioral intention, a newly added object, a structural delta, or an unresolved residual. The caller generates a driver:
 
-\[
+$$
 D_t=G_A(s_t,H_A,K_A).
-\]
+$$
 
 A translation responsibility proposes a set of qualified candidate local drivers:
 
-\[
+$$
 Q_t=T_{A\rightarrow B}(D_t,C_t),
-\]
+$$
 
 where $C_t$ contains authorized context and relevant perspective versions. B selects permitted local methods and nodes, producing echoes:
 
-\[
+$$
 E_t=\{R_{B,j}(Q_t,K_B):j\in J_t\}.
-\]
+$$
 
 The caller integrates the echoes and determines whether to accept a result, request clarification, change its perspective or granularity, or terminate:
 
-\[
+$$
 Z_t=F_A(E_t,D_t,H_A),\qquad
 (s_{t+1},a_t)=C_A(Z_t,K_A).
-\]
+$$
 
 Here $a_t$ denotes an authorized next action, including termination. These functions specify separable responsibilities rather than prescribed learning models.
 
