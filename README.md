@@ -290,4 +290,11 @@ Suggested provisional citation: *Dual-System Mountain-Echo Intelligence (DSMEI):
 
 ---
 
+## DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **From intelligence interaction to growing cooperation; from algorithm solos to evidence-governed, self-evolving intelligence organization.**
