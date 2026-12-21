@@ -1,0 +1,53 @@
+# Citation metadata for the initial DSMEI research release.
+# Add the confirmed DOI, date-released and license after release preparation.
+cff-version: 1.2.0
+message: "If you use, extend, evaluate, or build upon this research, please cite this repository."
+title: "Dual-System Mountain-Echo Intelligence (DSMEI): From Cross-System Localization and Algorithm Refactoring to In-Situ Growth, Emergent Language, and Self-Evolving Intelligence Orchestration"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+repository-code: "https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence"
+abstract: >-
+  Dual-System Mountain-Echo Intelligence (DSMEI) extends Mountain-Echo
+  localization to qualified interaction among independently organized and
+  growing intelligence systems. The proposed architecture combines
+  intelligence handshaking, caller-side perspective mapping, generalized
+  calling drivers, per-node echo qualification, evidence grouping, and
+  residual-driven adaptive recalling. It investigates the refactoring of
+  existing algorithms into reusable intelligence assets, in-situ computation
+  and three-site intelligence growth, interaction-driven language emergence,
+  structured Brain Unit interaction beyond prompts, and explicit–implicit
+  intelligence co-growth through differential-tree dispatch and offline
+  neural learning. Evidence-governed method learning, intelligence
+  responsibility discovery, dependency-aware conditional inheritance, and
+  recursive Flow Intelligence Unit composition provide research directions
+  toward growing cooperation and collective intelligence production.
+  This initial research collection contains conceptual papers, engineering
+  specifications, illustrative examples, registries, testable hypotheses,
+  and a staged validation roadmap. Its architectural and comparative
+  claims remain subject to independent experimental qualification; it does
+  not establish a fully implemented autonomous intelligence system.
+keywords:
+  - Structural Intelligence
+  - Dual-System Mountain-Echo Intelligence
+  - Mountain-Echo Search
+  - Cross-System Localization
+  - Calling–Echoing–Grouping
+  - Intelligence Handshaking Profile
+  - Caller-Side Perspective Mapping
+  - Differential Trees
+  - Generalized Calling Drivers
+  - In-Situ Intelligence Growth
+  - Algorithm Refactoring
+  - Emergent Language
+  - Explicit–Implicit Intelligence Co-Growth
+  - Method Evolution and Transfer
+  - Minimal Threshold Evolution
+  - Intelligence Responsibility Discovery
+  - Intelligence Dependency Graph
+  - Conditional Intelligence Inheritance
+  - Flow Intelligence Units
+  - Brain Unit Society Intelligence
+  - Collective Learning
