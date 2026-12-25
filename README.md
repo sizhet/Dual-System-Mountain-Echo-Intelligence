@@ -288,6 +288,14 @@ The remaining root assets in the revised plan are `RESEARCH-MAP.md`, `GLOSSARY.m
 
 Suggested provisional citation: *Dual-System Mountain-Echo Intelligence (DSMEI): From Cross-System Localization and Algorithm Refactoring to In-Situ Growth, Emergent Language, and Self-Evolving Intelligence Orchestration*, v0.1.0 research repository. Use the final citation metadata and license when published. No DOI, license terms or release date are invented here. `zenodo.json` is the non-hidden delivery filename; configure the final archive integration as required.
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+**Version:** v0.1.0 (conceptual research collection)  
+**License:** Apache-2.0
+
+**DOI:** TBD
+
 ---
 
 ## DBM-SI Series Navigation
