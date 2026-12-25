@@ -22,7 +22,7 @@ DSMEI generalizes this pattern to independently growing intelligence systems. Th
 
 ![Centralized versus in-situ computation](../figures/Fig-013-Centralized-versus-In-Situ-Computation.png)
 
-*Figure 13. Proposed comparison of asset movement and qualified request movement. The figure is a planned repository asset, not an experimental result.*
+*Figure 13. Proposed comparison of asset movement and qualified request movement.*
 
 ## 2. From Data Locality to Intelligence Locality
 

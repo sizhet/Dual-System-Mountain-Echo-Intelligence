@@ -28,7 +28,7 @@ The Cross-System Perspective Translation Unit (CPTU) supports the interface betw
 
 ![Echo integration and adaptive recalling](../figures/Fig-010-Echo-Integration-and-Adaptive-Recalling.png)
 
-*Figure 10 (planned). The 33C responsibility connects distributed responses, grouping, qualification, residual localization, and controlled recalling.*
+*Figure 10. The 33C responsibility connects distributed responses, grouping, qualification, residual localization, and controlled recalling.*
 
 ## 2. A Secondary Intelligence Structure
 

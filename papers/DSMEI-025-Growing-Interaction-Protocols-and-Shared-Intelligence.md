@@ -49,7 +49,7 @@ The layers are functional responsibilities, not a mandatory network stack. A sin
 
 ![Beyond prompt-based Brain Unit interaction](../figures/Fig-018-Beyond-Prompt-Based-Brain-Unit-Interaction.png)
 
-*Figure 018 (planned): heterogeneous calling representations and qualified interaction among Brain Units.*
+*Figure 018: heterogeneous calling representations and qualified interaction among Brain Units.*
 
 ## 4. A functional protocol model
 
@@ -127,7 +127,7 @@ These are engineering capability stages, not a mandatory sequence. G0 remains us
 
 ![Three-site intelligence growth](../figures/Fig-014-Three-Site-Intelligence-Growth.png)
 
-*Figure 014 (planned): local and cross-system retention sites.*
+*Figure 014: local and cross-system retention sites.*
 
 System A may retain improved calling strategies and echo integration methods. System B may retain improved local interpretation, localization, and response methods. Site X, the logical cross-system growth site, may retain mutually qualified vocabulary, perspective mappings, links, protocol versions, cooperation methods, and organizational templates.
 
@@ -153,7 +153,7 @@ Mother–child FIU inheritance can preserve qualified common contracts while spe
 
 ![From temporary organization to FIU](../figures/Fig-020-From-Temporary-Intelligence-Organization-to-FIU.png)
 
-*Figure 020 (planned): verified interaction experience and reusable flow intelligence.*
+*Figure 020: verified interaction experience and reusable flow intelligence.*
 
 ## 12. Bottom-up example: travel laptop matching
 

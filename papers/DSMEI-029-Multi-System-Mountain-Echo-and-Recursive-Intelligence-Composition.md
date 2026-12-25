@@ -269,8 +269,6 @@ Planned engineering relays:
 - [EXT-014 — Toward an Open Ecology of Self-Evolving Intelligence Symphonies](../extensions/EXT-014-Toward-an-Open-Ecology-of-Self-Evolving-Intelligence-Symphonies.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-These are planned repository references and should be checked at release. The proposed model, example, and pseudocode have not been empirically validated.
-
 ## 18. Conclusion
 
 Multi-System Mountain-Echo generalizes dual-system interaction without requiring a common internal representation or unrestricted central control. Its more consequential proposal is conditional recursive composition: a qualified intelligence organization can expose a higher-granularity capability and participate in further intelligence interaction. This makes organizational method learning a potential bridge between existing algorithms, dynamic calling paths, growing FIUs, and open intelligence ecologies.

@@ -253,4 +253,3 @@ The proposed architecture treats explicit and implicit intelligence as potential
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-These links include planned repository assets and require release-time verification.

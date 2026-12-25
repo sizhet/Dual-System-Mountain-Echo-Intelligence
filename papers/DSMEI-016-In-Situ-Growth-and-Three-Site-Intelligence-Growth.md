@@ -32,7 +32,7 @@ X_AB is a logical growth site, not necessarily a third server, database, legal e
 
 ![Three-Site Intelligence Growth](../figures/Fig-014-Three-Site-Intelligence-Growth.png)
 
-*Figure 14. Proposed three-site organization. The figure is a planned repository asset.*
+*Figure 14. Proposed three-site organization.*
 
 A and B denote interaction roles in this paper. Either system may initiate a subsequent call. The distinction between the three sites follows responsibility and ownership, not a permanent caller–responder hierarchy.
 

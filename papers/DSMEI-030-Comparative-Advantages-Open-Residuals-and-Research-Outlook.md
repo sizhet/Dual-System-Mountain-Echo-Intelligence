@@ -30,7 +30,7 @@ The examples in this release are design laboratories. They do not constitute com
 
 ![DSMEI overview](../figures/Fig-001-DSMEI-Overview.png)
 
-*Figure 1. Proposed DSMEI research architecture. Figure references in this paper are planned repository assets and must be checked at release.*
+*Figure 1. Proposed DSMEI research architecture.*
 
 ## 2. The minimal architectural transition
 

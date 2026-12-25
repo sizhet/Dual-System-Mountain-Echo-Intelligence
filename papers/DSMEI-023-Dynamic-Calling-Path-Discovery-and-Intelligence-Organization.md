@@ -79,7 +79,7 @@ The Control Plane authorizes discovery and execution, enforces budgets and selec
 
 ![Planned figure: Dynamic Calling Path Discovery](../figures/Fig-019-Dynamic-Calling-Path-Discovery.png)
 
-*Figure 19 (planned): Seed-driven discovery, capability qualification, path composition, execution, verification and retention.*
+*Figure 19: Seed-driven discovery, capability qualification, path composition, execution, verification and retention.*
 
 The proposed lifecycle contains eight stages:
 
@@ -130,7 +130,7 @@ A residual should first be localized to the smallest plausible responsibility or
 
 ![Planned figure: From Temporary Intelligence Organization to FIU](../figures/Fig-020-From-Temporary-Intelligence-Organization-to-FIU.png)
 
-*Figure 20 (planned): Repeated qualified interaction, path retention, method abstraction and FIU distillation.*
+*Figure 20: Repeated qualified interaction, path retention, method abstraction and FIU distillation.*
 
 A successful execution may justify retaining a trace. It does not by itself justify creating a new permanent Brain Unit. Repeated success across a declared task family may motivate abstraction into a reusable method or FIU.
 
@@ -258,7 +258,7 @@ Open residuals include distributed trust, conflicting capability advertisements,
 
 Start with deterministic Python modules and a small typed registry. Add fixed path templates, bounded discovery, version checks and independent synthetic-task verification. Introduce differential-tree variants only after baseline measurements. Add LLM-assisted proposals and offline learned rankings as separately evaluated components. Promote a candidate FIU only when repeated-task evidence justifies it.
 
-Related planned repository assets:
+Related repository assets:
 
 - [DSMEI-021 — Mountain-Echo as an AI Brain Unit Interaction Primitive](DSMEI-021-Mountain-Echo-as-an-AI-Brain-Unit-Interaction-Primitive.md)
 - [DSMEI-022 — Beyond Prompts](DSMEI-022-Beyond-Prompts-Generalized-Structural-Calling-Drivers.md)

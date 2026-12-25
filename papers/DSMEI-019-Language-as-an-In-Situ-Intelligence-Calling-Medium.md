@@ -41,7 +41,7 @@ A small message can trigger expensive or incorrect computation. Large activation
 
 ![Language-mediated in-situ intelligence activation](../figures/Fig-016-Language-Mediated-In-Situ-Intelligence-Activation.png)
 
-*Figure 16 (planned). A compact calling expression activates qualified local intelligence through perspective translation and response methods. Evidence and residuals return to the caller. The diagram is a conceptual architecture, not a measured performance result.*
+*Figure 16. A compact calling expression activates qualified local intelligence through perspective translation and response methods. Evidence and residuals return to the caller. The diagram is a conceptual architecture, not a measured performance result.*
 
 System A possesses its own perspectives, objectives, methods, and historical experience. System B possesses independently organized assets. Their representations need not be isomorphic.
 

@@ -225,7 +225,7 @@ Language need not be treated exclusively as a fixed prerequisite for intelligent
 
 The immediate engineering objective is a small, reproducible laboratory that tests this loop without hidden shared semantics. More ambitious language and organizational capabilities should be introduced only after earlier stages have been qualified.
 
-Related planned repository assets:
+Related repository assets:
 
 - [DSMEI-019 — Language as an In-Situ Intelligence Calling Medium](DSMEI-019-Language-as-an-In-Situ-Intelligence-Calling-Medium.md)
 - [DSMEI-020 — Residual-Driven Language Growth and Low-Cost Consensus](DSMEI-020-Residual-Driven-Language-Growth-and-Low-Cost-Consensus.md)

@@ -235,8 +235,6 @@ Planned companion assets:
 - [EXT-009 — Cross-System Consensus, Trust and Strategic Interaction](../extensions/EXT-009-Cross-System-Consensus-Trust-and-Strategic-Interaction.md)
 - [Research hypotheses](../research/TESTABLE-HYPOTHESES.md) and [evaluation protocol](../research/BENCHMARK-AND-EVALUATION-PROTOCOL.md).
 
-Links are planned repository-relative references; companion files and figure availability must be checked before release.
-
 ## 18. Conclusion
 
 Residual-driven language growth connects semantic correction to the broader DSMEI method-learning architecture. Its objective is not maximal vocabulary or universal agreement, but qualified, economical, revisable interaction between independently growing intelligence systems.

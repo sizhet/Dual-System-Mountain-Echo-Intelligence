@@ -234,4 +234,3 @@ The next research step is to examine where such computation and growth should oc
 - [EXT-014 — Toward an Open Ecology of Self-Evolving Intelligence Symphonies](../extensions/EXT-014-Toward-an-Open-Ecology-of-Self-Evolving-Intelligence-Symphonies.md)
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 
-Planned repository assets are forward references until generated and checked during release preparation.

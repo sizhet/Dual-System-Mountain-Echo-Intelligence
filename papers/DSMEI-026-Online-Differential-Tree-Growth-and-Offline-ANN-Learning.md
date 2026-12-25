@@ -25,7 +25,7 @@ The guiding principle is **Fast Local Growth + Slow Global Learning**. Fast and 
 
 ![Online differential-tree growth and offline ANN learning](../figures/Fig-021-Online-Tree-Growth-and-Offline-ANN-Learning.png)
 
-*Figure 21 (planned): Two learning cadences connected by qualified interaction histories and a hybrid Control Plane.*
+*Figure 21: Two learning cadences connected by qualified interaction histories and a hybrid Control Plane.*
 
 The architecture separates four responsibilities:
 

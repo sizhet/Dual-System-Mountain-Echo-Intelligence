@@ -37,7 +37,7 @@ Independence is therefore a design property with degrees, not a binary assertion
 
 ![Independent non-isomorphic localization structures](../figures/Fig-003-Independent-Non-Isomorphic-Localization-Structures.png)
 
-*Figure 3 (planned): Two independent systems maintain local structures while exposing qualified interaction interfaces.*
+*Figure 3: Two independent systems maintain local structures while exposing qualified interaction interfaces.*
 
 ## 3. A reference model of an intelligence system
 
@@ -123,7 +123,7 @@ Repeated interaction may produce reusable intelligence in three distinct locatio
 
 ![Three-site intelligence growth](../figures/Fig-014-Three-Site-Intelligence-Growth.png)
 
-*Figure 14 (planned): Local growth in A and B and qualified growth of their interaction relationship.*
+*Figure 14: Local growth in A and B and qualified growth of their interaction relationship.*
 
 | Site | Candidate growth assets | Qualification |
 |---|---|---|
@@ -251,8 +251,6 @@ DSMEI proposes that both ends of Mountain-Echo be treated as independently organ
 The central design principle is **independent growth with qualified interaction**. It does not reject common standards or centralized computation; it makes their adoption a qualified engineering decision. The proposed comparative advantages remain subject to controlled experiments.
 
 ## Related repository assets
-
-The following relative links are planned repository assets; their presence and implementation status must be checked before release.
 
 - [DSMEI-001 — Foundational paper](DSMEI-001-Dual-System-Mountain-Echo-Intelligence.md)
 - [DSMEI-002 — From single-system search to cross-system interaction](DSMEI-002-From-Single-System-Search-to-Cross-System-Interaction.md)

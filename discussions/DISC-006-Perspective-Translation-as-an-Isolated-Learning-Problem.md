@@ -251,4 +251,3 @@ This direction links the original dual-system Mountain-Echo proposal to algorith
 - [DSMEI-028 — Cross-System Method Learning and Secondary Intelligence Structures](../papers/DSMEI-028-Cross-System-Method-Learning-and-Secondary-Intelligence-Structures.md)
 - [DISC-007 — Integrated Consensus and Research Reflections](DISC-007-Integrated-Consensus-and-Research-Reflections.md)
 
-All figure links are planned repository-relative references. Their availability and all cross-references must be checked before release.

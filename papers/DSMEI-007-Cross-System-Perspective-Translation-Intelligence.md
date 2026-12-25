@@ -282,4 +282,3 @@ The central research proposition is that perspective translation is not merely a
 - [Perspective Translation Registry](../registry/PERSPECTIVE-TRANSLATION-REGISTRY.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
-Some links refer to planned v0.1.0 assets not yet generated.

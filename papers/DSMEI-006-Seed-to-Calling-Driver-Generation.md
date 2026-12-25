@@ -59,7 +59,7 @@ A seed record should carry identity, provenance, subject, intent, relevant delta
 
 ![Seed-to-Calling-Driver Generation](../figures/Fig-004-Seed-to-Calling-Driver-Generation.png)
 
-*Figure 4 (planned): independent generation, qualification, and learning of calling drivers.*
+*Figure 4: independent generation, qualification, and learning of calling drivers.*
 
 The proposed 33A structure contains six logical responsibilities:
 

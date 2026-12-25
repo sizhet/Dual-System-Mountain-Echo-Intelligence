@@ -34,7 +34,7 @@ A successful translation is not necessarily a successful interaction: the target
 
 ![Proposed offline translation learning architecture](../figures/Fig-008-Offline-ANN-and-Transformer-Translation-Learning.png)
 
-*Figure 8 (planned): qualified historical trajectories feed offline learners; candidate outputs remain subject to local qualification and downstream verification.*
+*Figure 8: qualified historical trajectories feed offline learners; candidate outputs remain subject to local qualification and downstream verification.*
 
 ## 3. Formal learning problem
 
@@ -139,7 +139,7 @@ The Control Plane may directly dispatch an exact qualified mapping even when abu
 
 ![Online and offline co-growth](../figures/Fig-021-Online-Tree-Growth-and-Offline-ANN-Learning.png)
 
-*Figure 21 (planned): local updates and periodic offline learning operate on different time scales.*
+*Figure 21: local updates and periodic offline learning operate on different time scales.*
 
 ## 12. Bidirectional distillation
 

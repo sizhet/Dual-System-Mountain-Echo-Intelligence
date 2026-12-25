@@ -248,7 +248,7 @@ Open research includes learning when to create a new driver type, discovering eq
 
 *Planned Figure 018. Conceptual architecture: seed generation, alternative driver families, qualified translation, direct calling or discovery, local execution, echo verification, and retention. The figure is a forward reference.*
 
-Related planned repository assets:
+Related repository assets:
 
 - [DSMEI-006 — Seed to Calling Driver Generation](DSMEI-006-Seed-to-Calling-Driver-Generation.md)
 - [DSMEI-007 — Cross-System Perspective Translation](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)

@@ -246,4 +246,3 @@ The MTE investigated here changes the status of the search boundary: both sides 
 - [EX-002 — Reverse calling](../examples/EX-002-Reverse-Calling-Product-Search-and-Recommendation.md)
 - [Research baselines](../research/BASELINES-AND-RELATED-WORK.md)
 
-*Release note: figure and related-document links are planned repository-relative references; assets not yet generated must be checked before release.*

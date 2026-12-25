@@ -73,7 +73,7 @@ See [DSMEI-013](DSMEI-013-Intelligence-Ready-Algorithms-and-Open-Method-Interfac
 
 ![Existing algorithm refactoring architecture](../figures/Fig-011-Existing-Algorithm-Refactoring-Architecture.png)
 
-*Figure 11 (planned). Existing algorithms retain their specialized implementations while adapters expose qualified responsibilities to the interaction architecture.*
+*Figure 11. Existing algorithms retain their specialized implementations while adapters expose qualified responsibilities to the interaction architecture.*
 
 DSMEI provides a relatively stable interaction skeleton with open internal methods:
 
@@ -90,7 +90,7 @@ The skeleton does not require a common implementation language, global data mode
 
 ![From algorithm solos to self-evolving symphonies](../figures/Fig-012-From-Algorithm-Solos-to-Self-Evolving-Symphonies.png)
 
-*Figure 12 (planned). Three evolutionary stages of algorithm organization.*
+*Figure 12. Three evolutionary stages of algorithm organization.*
 
 **Stage A — Algorithm Solo.** A specialized algorithm solves a bounded task. Its value may already be substantial. The architecture should preserve this competence.
 
