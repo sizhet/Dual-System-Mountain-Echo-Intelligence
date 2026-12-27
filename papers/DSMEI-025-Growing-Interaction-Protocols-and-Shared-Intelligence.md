@@ -264,10 +264,10 @@ The next research step is to examine the complementary timescales of online diff
 - [DSMEI-023 — Dynamic Calling Path Discovery](DSMEI-023-Dynamic-Calling-Path-Discovery-and-Intelligence-Organization.md)
 - [DSMEI-024 — Growing FIU Ecology](DSMEI-024-From-Agentic-Interaction-to-Growing-FIU-Ecology.md)
 - [DSMEI-026 — Online Differential Tree Growth and Offline ANN Learning](DSMEI-026-Online-Differential-Tree-Growth-and-Offline-ANN-Learning.md)
-- [SPEC-005 — Calling and Echo Envelopes](../specs/SPEC-005-Calling-Envelope-and-Echo-Envelope.md)
-- [SPEC-014 — Retention and Ownership](../specs/SPEC-014-Cross-System-Intelligence-Retention-and-Ownership.md)
-- [SPEC-015 — Brain Unit and FIU Interaction Protocol](../specs/SPEC-015-Brain-Unit-and-FIU-Interaction-Protocol.md)
-- [Interaction Protocol Registry](../registry/INTERACTION-PROTOCOL-REGISTRY.md)
-- [Benchmark and Evaluation Protocol](../research/BENCHMARK-AND-EVALUATION-PROTOCOL.md)
+- [SPEC-005-Caller-Side-Perspective-Mapping-and-Translation-Interface.md](../specs/SPEC-005-Caller-Side-Perspective-Mapping-and-Translation-Interface.md)
+- [SPEC-014-Growing-Interaction-Protocol-and-Intelligence-Interoperability.md](../specs/SPEC-014-Growing-Interaction-Protocol-and-Intelligence-Interoperability.md)
+- [SPEC-015-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md](../specs/SPEC-015-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md)
+- [INTERACTION-PRIMITIVE-REGISTRY.md](../registry/INTERACTION-PRIMITIVE-REGISTRY.md)
+- [BENCHMARK-DESIGN.md](../research/BENCHMARK-DESIGN.md))
 
-Related research lineage: [Language-Mediated Structural Intelligence](https://github.com/sizhet/Language-Mediated-Structural-Intelligence), [Flow Intelligence Units](https://github.com/sizhet/Flow-Intelligence-Units), [Method Evolution and Transfer](https://github.com/sizhet/Method-Evolution-and-Transfer), and [Node CCC Intelligence Inheritance](https://github.com/sizhet/Node-CCC-Intelligence-Inheritance). These links identify research lineage, not empirical evidence for the hypotheses above. Planned figures and forward references require repository-wide release checking.
+Related research lineage: [Language-Mediated Structural Intelligence](https://github.com/sizhet/Language-Mediated-Structural-Intelligence), [Flow Intelligence Units](https://github.com/sizhet/Flow-Intelligence-Units), [Method Evolution and Transfer](https://github.com/sizhet/Method-Evolution-and-Transfer), and [Node CCC Intelligence Inheritance](https://github.com/sizhet/Node-CCC-Intelligence-Inheritance). 
