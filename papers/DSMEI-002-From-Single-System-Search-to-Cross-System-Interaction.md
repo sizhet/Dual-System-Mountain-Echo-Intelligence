@@ -241,8 +241,8 @@ The MTE investigated here changes the status of the search boundary: both sides 
 - [DSMEI-005 — Generalized calling, echo and re-calling](DSMEI-005-Generalized-Calling-Echo-and-Recalling-Architecture.md)
 - [DSMEI-007 — Cross-system perspective translation](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)
 - [DSMEI-012 — Algorithm refactoring](DSMEI-012-From-Algorithm-Replacement-to-Algorithm-Refactoring.md)
-- [SPEC-001 — Reference architecture](../specs/SPEC-001-DSMEI-Reference-Architecture.md)
-- [EX-001 — Supply-demand matching](../examples/EX-001-Basic-Dual-System-Supply-Demand-Matching.md)
-- [EX-002 — Reverse calling](../examples/EX-002-Reverse-Calling-Product-Search-and-Recommendation.md)
+- [SPEC-001-DSMEI-Reference-Architecture.md](../specs/SPEC-001-DSMEI-Reference-Architecture.md)
+- [EX-001-Minimal-Dual-System-Mountain-Echo-Lab.md](../examples/EX-001-Minimal-Dual-System-Mountain-Echo-Lab.md)
+- [EX-002-Caller-Side-Perspective-Mapping-and-Intelligence-Handshaking-Lab.md](../examples/EX-002-Caller-Side-Perspective-Mapping-and-Intelligence-Handshaking-Lab.md)
 - [Research baselines](../research/BASELINES-AND-RELATED-WORK.md)
 
