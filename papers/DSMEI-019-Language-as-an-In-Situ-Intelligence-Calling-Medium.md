@@ -270,10 +270,10 @@ The objective is not to maximize the amount of computation triggered by a word. 
 - [DSMEI-018 — Emergent Language](DSMEI-018-From-Pre-Language-Interaction-to-Emergent-Language.md)
 - [DSMEI-020 — Residual-Driven Language Growth](DSMEI-020-Residual-Driven-Language-Growth-and-Low-Cost-Consensus.md)
 - [DSMEI-022 — Generalized Calling Drivers](DSMEI-022-Beyond-Prompts-Generalized-Structural-Calling-Drivers.md)
-- [SPEC-004 — Calling Driver Schema](../specs/SPEC-004-Generalized-Calling-Driver-Schema.md)
-- [SPEC-006 — Perspective Translation Interface](../specs/SPEC-006-Cross-System-Perspective-Translation-Interface.md)
-- [EX-017 — Prompt-Based versus Structural Interaction](../examples/EX-017-Prompt-Based-versus-Structural-Brain-Unit-Interaction.md)
-- [EXT-008 — Language Scaling and Meta-Language](../extensions/EXT-008-Interaction-Driven-Language-Scaling-and-Meta-Language.md)
+- [SPEC-004-Intelligence-Handshaking-Profile.md](../specs/SPEC-004-Intelligence-Handshaking-Profile.md)
+- [SPEC-006-Generalized-Calling-Driver-Interface.md](../specs/SPEC-006-Generalized-Calling-Driver-Interface.md)
+- [EX-017-Dynamic-Supply-Demand-Matching-and-Mutual-Mountain-Echo-Lab.md](../examples/EX-017-Dynamic-Supply-Demand-Matching-and-Mutual-Mountain-Echo-Lab.md)
+- [EXT-008-Intelligence-Responsibility-Discovery-and-Adaptive-Secondary-Structure-Evolution.md](../extensions/EXT-008-Intelligence-Responsibility-Discovery-and-Adaptive-Secondary-Structure-Evolution.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
 Some linked assets are planned for v0.1.0 and may not yet exist. This paper is a research proposal; examples are synthetic and pseudocode has not been executed.
