@@ -257,9 +257,9 @@ The central design principle is **independent growth with qualified interaction*
 - [DSMEI-007 — Perspective translation](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)
 - [DSMEI-015 — In-situ computation](DSMEI-015-In-Situ-Computation-and-Intelligence-Locality.md)
 - [DSMEI-016 — Three-site intelligence growth](DSMEI-016-In-Situ-Growth-and-Three-Site-Intelligence-Growth.md)
-- [SPEC-002 — Independent system and subject model](../specs/SPEC-002-Independent-System-and-Subject-Model.md)
-- [EX-003 — Non-isomorphic localization perspectives](../examples/EX-003-Non-Isomorphic-Localization-Perspectives.md)
-- [EX-008 — Three-site growth laboratory](../examples/EX-008-Three-Site-Intelligence-Growth-Laboratory.md)
+- [SPEC-002-Independent-System-and-Subject-Model.md](../specs/SPEC-002-Independent-System-and-Subject-Model.md)
+- [EX-003-Generalized-Calling-Driver-and-Adaptive-Dispatch-Lab.md](../examples/EX-003-Generalized-Calling-Driver-and-Adaptive-Dispatch-Lab.md)
+- [EX-008-Interaction-Driven-Language-Growth-and-Semantic-Qualification-Lab.md](../examples/EX-008-Interaction-Driven-Language-Growth-and-Semantic-Qualification-Lab.md)
 - [Claims and evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
