@@ -26,8 +26,6 @@ This paper focuses on 33B. Its central question is how a receiving node can cont
 
 ![Proposed per-node echo intelligence architecture](../figures/Fig-009-Per-Node-Echo-Intelligence-and-Qualification.png)
 
-*Figure 1. Planned architecture illustration; the figure is a forward reference.*
-
 ## 2. From searchable nodes to intelligent response responsibilities
 
 A conventional search node may represent an object, index partition, category, or feature vector. DSMEI preserves these representations and adds an optional response responsibility. The node can determine whether a request is relevant, whether an applicable method exists, what evidence may be returned, and what remains unresolved.
