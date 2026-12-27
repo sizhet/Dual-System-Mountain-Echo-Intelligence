@@ -267,13 +267,11 @@ This is a research direction, not an assertion that the envisioned self-evolving
 - [DSMEI-013: Intelligence-ready algorithms](../papers/DSMEI-013-Intelligence-Ready-Algorithms-and-Open-Method-Interfaces.md)
 - [DSMEI-014: Intelligence symphonies](../papers/DSMEI-014-From-Algorithm-Solos-to-Self-Evolving-Intelligence-Symphonies.md)
 - [DSMEI-028: Secondary intelligence structures](../papers/DSMEI-028-Cross-System-Method-Learning-and-Secondary-Intelligence-Structures.md)
-- [SPEC-012: Algorithm adapter](../specs/SPEC-012-Intelligence-Ready-Algorithm-Adapter.md)
-- [EX-005: Refactoring existing algorithms](../examples/EX-005-Refactoring-Existing-Search-and-Recommendation-Algorithms.md)
-- [EX-006: Solo versus symphony](../examples/EX-006-Algorithm-Solo-versus-Coordinated-Algorithm-Symphony.md)
-- [EXT-006: Autonomous refactoring method learning](../extensions/EXT-006-Autonomous-Algorithm-Refactoring-Method-Learning.md)
+- [SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md](../specs/SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md)
+- [EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md](../examples/EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md)
+- [EX-006-In-Situ-Computation-and-Three-Site-Intelligence-Growth-Lab.md](../examples/EX-006-In-Situ-Computation-and-Three-Site-Intelligence-Growth-Lab.md)
+- [EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md](../extensions/EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md)
 - [Method Evolution and Transfer](https://github.com/sizhet/Method-Evolution-and-Transfer)
 - [Flow Intelligence Units](https://github.com/sizhet/Flow-Intelligence-Units)
-
-Planned figures and forward references are subject to repository-level release verification. The catalog is synthetic, the evaluation protocol is proposed, and no benchmark results are reported.
 
 **Closing reflection:** Let qualified algorithms retain their professional strengths. Let their interfaces enable cooperation. Let verified cooperation become reusable method intelligence. Let the organization evolve only where evidence justifies change.
