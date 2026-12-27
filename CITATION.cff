@@ -7,6 +7,8 @@ type: dataset
 authors:
   - family-names: Tan
     given-names: Sizhe
+  # Non-human collaborative contribution; not an institutional author.
+  - name: "GPT-Obot (ChatGPT, OpenAI; AI Research Collaborator)"
 version: "0.1.0"
 repository-code: "https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence"
 abstract: >-
@@ -51,3 +53,7 @@ keywords:
   - Flow Intelligence Units
   - Brain Unit Society Intelligence
   - Collective Learning
+license: Apache-2.0
+# Confirm the actual date at publication; adjust if the release date changes.
+date-released: "2026-12-26"
+# Add the version-specific DOI once Zenodo registers the release.

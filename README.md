@@ -284,17 +284,17 @@ Contributions should identify a stable claim or residual, propose a bounded inte
 
 ## 12. Release assets and citation
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator:** GPT-Obot (ChatGPT, OpenAI)  
+**Version:** v0.1.0  
+**License:** [Apache-2.0](LICENSE)  
+**DOI:** TBD
+
+**Repository:** [Dual-System-Mountain-Echo-Intelligence](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence)
+
 The remaining root assets in the revised plan are `RESEARCH-MAP.md`, `GLOSSARY.md`, `FIGURE-INDEX.md`, `AUTHORS-REFLECTION.md`, `FUTURE-DIRECTIONS.md`, `RELAY-INVITATION.md`, `CHANGELOG.md`, `CITATION.cff`, `zenodo.json`, `LICENSE`, `GitHub-Release-Notes-v0.1.0.md`, `ResearchGate-Description.txt` and `DSMEI-v0.1.0-ResearchGate-Overview.pdf`. The implementation and relay directories each have a planned README. These filenames are listed as planned assets rather than active links until assembled.
 
 Suggested provisional citation: *Dual-System Mountain-Echo Intelligence (DSMEI): From Cross-System Localization and Algorithm Refactoring to In-Situ Growth, Emergent Language, and Self-Evolving Intelligence Orchestration*, v0.1.0 research repository. Use the final citation metadata and license when published. No DOI, license terms or release date are invented here. `zenodo.json` is the non-hidden delivery filename; configure the final archive integration as required.
-
-**Human Author and Research Lead:** Sizhe Tan  
-**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
-
-**Version:** v0.1.0 (conceptual research collection)  
-**License:** Apache-2.0
-
-**DOI:** TBD
 
 ---
 

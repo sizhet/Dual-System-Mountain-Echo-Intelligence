@@ -8,6 +8,7 @@
   "description": "<p>Dual-System Mountain-Echo Intelligence (DSMEI) extends Mountain-Echo localization to qualified interaction among independently organized and growing intelligence systems. The proposed architecture combines intelligence handshaking, caller-side perspective mapping, generalized calling drivers, per-node echo qualification, evidence grouping, and residual-driven adaptive recalling. It investigates the refactoring of existing algorithms into reusable intelligence assets, in-situ computation and three-site intelligence growth, interaction-driven language emergence, structured Brain Unit interaction beyond prompts, and explicit–implicit intelligence co-growth through differential-tree dispatch and offline neural learning. Evidence-governed method learning, intelligence responsibility discovery, dependency-aware conditional inheritance, and recursive Flow Intelligence Unit composition provide research directions toward growing cooperation and collective intelligence production. This initial research collection contains conceptual papers, engineering specifications, illustrative examples, registries, testable hypotheses, and a staged validation roadmap. Its architectural and comparative claims remain subject to independent experimental qualification; it does not establish a fully implemented autonomous intelligence system.</p>",
   "upload_type": "dataset",
   "version": "0.1.0",
+  "license": "Apache-2.0",
   "language": "eng",
   "keywords": [
     "Structural Intelligence",
