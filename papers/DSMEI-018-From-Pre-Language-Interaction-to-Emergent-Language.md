@@ -229,10 +229,10 @@ Related repository assets:
 
 - [DSMEI-019 — Language as an In-Situ Intelligence Calling Medium](DSMEI-019-Language-as-an-In-Situ-Intelligence-Calling-Medium.md)
 - [DSMEI-020 — Residual-Driven Language Growth and Low-Cost Consensus](DSMEI-020-Residual-Driven-Language-Growth-and-Low-Cost-Consensus.md)
-- [EX-014 — Zero Shared Vocabulary Interaction Laboratory](../examples/EX-014-Zero-Shared-Vocabulary-Interaction-Laboratory.md)
-- [EX-015 — Residual-Driven Vocabulary and Semantic Growth](../examples/EX-015-Residual-Driven-Vocabulary-and-Semantic-Growth.md)
-- [EX-016 — Compositional Language and Third-System Inheritance](../examples/EX-016-Compositional-Language-and-Third-System-Inheritance.md)
-- [EXT-008 — Interaction-Driven Language Scaling and Meta-Language](../extensions/EXT-008-Interaction-Driven-Language-Scaling-and-Meta-Language.md)
+- [EX-014-Integrated-Validation-Governance-and-Evolution-Control-Lab.md](../examples/EX-014-Integrated-Validation-Governance-and-Evolution-Control-Lab.md)
+- [EX-015-End-to-End-DSMEI-Integrated-MVP-Lab.md](../examples/EX-015-End-to-End-DSMEI-Integrated-MVP-Lab.md)
+- [EX-016-Cross-Domain-DSMEI-Application-and-Algorithm-Refactoring-Lab.md](../examples/EX-016-Cross-Domain-DSMEI-Application-and-Algorithm-Refactoring-Lab.md)
+- [EXT-008-Intelligence-Responsibility-Discovery-and-Adaptive-Secondary-Structure-Evolution.md](../extensions/EXT-008-Intelligence-Responsibility-Discovery-and-Adaptive-Secondary-Structure-Evolution.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
 All forward references identify planned assets in the v0.1.0 repository structure. Their existence and consistency must be checked before release.
