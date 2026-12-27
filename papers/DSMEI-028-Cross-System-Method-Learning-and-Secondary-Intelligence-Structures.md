@@ -272,8 +272,8 @@ Related DSMEI texts:
 - [DSMEI-026 — Online Differential Tree Growth and Offline ANN Learning](DSMEI-026-Online-Differential-Tree-Growth-and-Offline-ANN-Learning.md)
 - [DSMEI-027 — Bidirectional Distillation and Hybrid Translation Intelligence](DSMEI-027-Bidirectional-Distillation-and-Hybrid-Translation-Intelligence.md)
 - [DSMEI-029 — Multi-System Mountain-Echo and Recursive Intelligence Composition](DSMEI-029-Multi-System-Mountain-Echo-and-Recursive-Intelligence-Composition.md)
-- [EXT-011 — Dynamic Discovery of Intelligence Responsibilities](../extensions/EXT-011-Dynamic-Discovery-of-Intelligence-Responsibilities.md)
-- [SPEC-017 — Method Learning, Distillation, and Versioning](../specs/SPEC-017-Method-Learning-Distillation-and-Versioning.md)
+- [EXT-011-Dynamic-Supply-Demand-Matching-and-Mutual-Intelligence-Evolution.md](../extensions/EXT-011-Dynamic-Supply-Demand-Matching-and-Mutual-Intelligence-Evolution.md)
+- [SPEC-017-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution.md](../specs/SPEC-017-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
 Related research programs: [Method Evolution and Transfer](https://github.com/sizhet/Method-Evolution-and-Transfer), [Flow Intelligence Units](https://github.com/sizhet/Flow-Intelligence-Units), [Node CCC Intelligence Inheritance](https://github.com/sizhet/Node-CCC-Intelligence-Inheritance), and [Evolutionary Freedom of Intelligence](https://github.com/sizhet/Evolutionary-Freedom-of-Intelligence). Repository links are research pointers, not independently verified literature evidence. Planned figures and forward references require release-time verification.
