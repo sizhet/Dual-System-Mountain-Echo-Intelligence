@@ -20,8 +20,6 @@ The transition is not automatic. A one-off successful interaction may never recu
 
 ![From temporary intelligence organization to FIU](../figures/Fig-020-From-Temporary-Intelligence-Organization-to-FIU.png)
 
-*Figure 1. Planned conceptual illustration; arrows represent candidate transitions requiring qualification, not established performance improvements.*
-
 ## 2. Complementary intelligence responsibilities
 
 | Responsibility | Agentic exploration | Qualified FIU execution |
@@ -213,10 +211,10 @@ The next research step is to examine how interaction protocols themselves become
 - [DSMEI-016 — Three-Site Growth](DSMEI-016-In-Situ-Growth-and-Three-Site-Intelligence-Growth.md)
 - [DSMEI-021 — Brain Unit Interaction](DSMEI-021-Mountain-Echo-as-an-AI-Brain-Unit-Interaction-Primitive.md)
 - [DSMEI-025 — Growing Interaction Protocols](DSMEI-025-Growing-Interaction-Protocols-and-Shared-Intelligence.md)
-- [SPEC-015 — Brain Unit and FIU Protocol](../specs/SPEC-015-Brain-Unit-and-FIU-Interaction-Protocol.md)
-- [SPEC-016 — Calling Path Lifecycle](../specs/SPEC-016-Dynamic-Calling-Path-and-Organization-Lifecycle.md)
-- [SPEC-017 — Distillation and Versioning](../specs/SPEC-017-Method-Learning-Distillation-and-Versioning.md)
-- [EX-019 — Calling Path Discovery and FIU Retention](../examples/EX-019-Dynamic-Calling-Path-Discovery-and-FIU-Retention.md)
+- [SPEC-015-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md](../specs/SPEC-015-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md)
+- [SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md](../specs/SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md)
+- [SPEC-017-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution.md](../specs/SPEC-017-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution.md)
+- [EX-019-Growing-Cooperation-Methods-and-Collective-Learning-Lab.md](../examples/EX-019-Growing-Cooperation-Methods-and-Collective-Learning-Lab.md)
 - [FIU research repository](https://github.com/sizhet/Flow-Intelligence-Units)
 
 Repository references include planned assets. Their presence and compatibility should be checked before release.
