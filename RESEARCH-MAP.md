@@ -49,9 +49,12 @@ These stages are qualification milestones, not calendar commitments. Functional 
 - [METRICS-AND-EVALUATION](research/METRICS-AND-EVALUATION.md)
 - [MVP-VALIDATION-ROADMAP](research/MVP-VALIDATION-ROADMAP.md)
 - [OPEN-RESIDUALS-AND-RELAY](research/OPEN-RESIDUALS-AND-RELAY.md)
-- [README](research/README.md)
 - [RESEARCH-PRIORITIES](research/RESEARCH-PRIORITIES.md)
 - [TESTABLE-HYPOTHESES](research/TESTABLE-HYPOTHESES.md)
+- [DBM-SI-Series-of-gitHub-Repositories.md](research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+- [DBM-SI-Series-of-gitHub-Repositories.pdf](research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.pdf)
+- [README](research/README.md)
+
 ## 6. Registry perspectives
 Registry identifiers are research references, not operational admission records. Use the relevant registry for canonical names and scope; use evidence records and actual dependency edges for runtime decisions.
 - [CALLING-DRIVER-REGISTRY.md](registry/CALLING-DRIVER-REGISTRY.md)
@@ -122,7 +125,7 @@ Three priority discriminating experiments are caller versus responder responsibi
 - [DISC-007-Integrated-Consensus-and-Research-Reflections](discussions/DISC-007-Integrated-Consensus-and-Research-Reflections.md)
 - [DISC-008-Caller-Side-Perspective-Mapping-and-Intelligence-Handshaking](discussions/DISC-008-Caller-Side-Perspective-Mapping-and-Intelligence-Handshaking.md)
 ## 11. Inventory and maintenance
-The revised release target is 156 files versus the original 153: 30 papers, 18 specs, 20 examples, 14 extensions, 12 registry files, 14 research files, 8 discussions, 24 figures, 14 root files and two implementation/relay entry files. This is a planned release inventory, not a completion certificate.
+The revised release target is 159 files versus the original 153: 30 papers, 18 specs, 20 examples, 14 extensions, 12 registry files, 16 research files, 8 discussions, 24 figures, 15 root files and two implementation/relay entry files. This is a planned release inventory, not a completion certificate.
 Update this map when identifiers, responsibilities or evidence scope change. Preserve old identifiers or explicit aliases, distinguish semantic changes from metadata changes, and review affected links. Never silently promote a proposed architecture to a validated result.
 For returning researchers and AI messengers, recover the [high-water marks](research/HIGH-WATER-MARKS.md), then review the latest amendment, evidence ledger and unresolved residuals before proposing new work.
 

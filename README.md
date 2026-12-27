@@ -83,7 +83,7 @@ These are qualification stages, not calendar commitments. See [research prioriti
 
 ## 7. Repository organization and release scope
 
-The initial planning manifest proposed 153 files. The revised target is 156, excluding the planning manifest itself: one additional discussion and two net additional research documents. The following inventory reflects actual generated text filenames, rather than obsolete planned names. Figures use the intended canonical filenames; final assembly, renaming, image review and release metadata remain release tasks.
+The initial planning manifest proposed 153 files. The revised target is 159, excluding the planning manifest itself: one additional discussion and two net additional research documents. The following inventory reflects actual generated text filenames, rather than obsolete planned names. Figures use the intended canonical filenames; final assembly, renaming, image review and release metadata remain release tasks.
 
 | Directory | Revised count | Responsibility |
 |---|---:|---|
@@ -92,13 +92,13 @@ The initial planning manifest proposed 153 files. The revised target is 156, exc
 | examples/ | 20 | Reference laboratories |
 | extensions/ | 14 | Research extensions |
 | registry/ | 12 | Stable research identifiers and structured catalog |
-| research/ | 14 | Evidence, experiments and roadmap |
+| research/ | 16 | Evidence, experiments and roadmap |
 | discussions/ | 8 | Research provenance and amendments |
 | figures/ | 24 | Conceptual visual assets |
 | root | 14 | Navigation and release assets |
 | implementation/ | 1 | Implementation entry |
 | relay/ | 1 | Contribution entry |
-| **Total target** | **156** | Not a completed release count |
+| **Total target** | **159** | Not a completed release count |
 
 The specifications, examples, extensions and registry were reorganized without increasing their counts. Numeric IDs alone must not be used to resolve links from the original plan: several IDs now designate different responsibilities. Research changes include `HIGH-WATER-MARKS.md` replacing `RESEARCH-HIGH-WATER-MARKS.md`, and the original combined benchmark protocol being separated into benchmark design, metrics and experiment protocol. DISC-008 records the caller-side responsibility amendment.
 
@@ -213,7 +213,7 @@ The specifications, examples, extensions and registry were reorganized without i
 - [QUALIFICATION-AND-EVIDENCE-REGISTRY.md](registry/QUALIFICATION-AND-EVIDENCE-REGISTRY.md)
 - [README.md](registry/README.md)
 
-### `research/` — 14 files
+### `research/` — 16 files
 
 - [ABLATION-AND-CONTROLLED-DELTA-EXPERIMENTS.md](research/ABLATION-AND-CONTROLLED-DELTA-EXPERIMENTS.md)
 - [BASELINES-AND-RELATED-WORK.md](research/BASELINES-AND-RELATED-WORK.md)
@@ -226,9 +226,11 @@ The specifications, examples, extensions and registry were reorganized without i
 - [METRICS-AND-EVALUATION.md](research/METRICS-AND-EVALUATION.md)
 - [MVP-VALIDATION-ROADMAP.md](research/MVP-VALIDATION-ROADMAP.md)
 - [OPEN-RESIDUALS-AND-RELAY.md](research/OPEN-RESIDUALS-AND-RELAY.md)
-- [README.md](research/README.md)
 - [RESEARCH-PRIORITIES.md](research/RESEARCH-PRIORITIES.md)
 - [TESTABLE-HYPOTHESES.md](research/TESTABLE-HYPOTHESES.md)
+- [DBM-SI-Series-of-gitHub-Repositories.md](research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+- [DBM-SI-Series-of-gitHub-Repositories.pdf](research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.pdf)
+- [README.md](research/README.md)
 
 ### `discussions/` — 8 files
 

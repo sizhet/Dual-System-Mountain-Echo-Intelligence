@@ -91,13 +91,13 @@ The revised release assembly targets the following inventory, reflecting changes
 | `examples/` | 20 | Illustrative and locally reproducible laboratories |
 | `extensions/` | 14 | Extended research mechanisms |
 | `registry/` | 12 | Structured concepts, methods, interfaces, dependencies, and qualification |
-| `research/` | 14 | Evidence, hypotheses, baselines, experiments, and roadmap |
+| `research/` | 16 | Evidence, hypotheses, baselines, experiments, and roadmap |
 | `discussions/` | 8 | Research origins and refinements |
 | `figures/` | 24 | Conceptual research illustrations |
-| Root files | 14 | Navigation, citation, release, and research continuity |
+| Root files | 15 | Navigation, citation, release, and research continuity |
 | `implementation/` | 1 | Implementation entry point |
 | `relay/` | 1 | Research relay entry point |
-| **Total** | **156** | **Assembled release** |
+| **Total** | **159** | **Assembled release** |
 
 The seven core text directories contain 116 files. The initial plan of 153 files was expanded by one discussion and two research documents. The final release inventory must be reconciled against the tagged repository, including canonical figure filenames and any additional release assets.
 

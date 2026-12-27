@@ -6,7 +6,7 @@
 
 This index defines canonical filenames, English captions, primary insertion targets, related engineering assets and release review criteria for all 24 figures. It follows the revised [README](README.md) and [Research Map](RESEARCH-MAP.md), using actual text filenames. All figures are conceptual research illustrations unless explicitly linked to a measured result in the evidence ledger. A check mark, upward arrow or numerical score is not evidence of validation.
 
-The current workspace contains 20 generically named PNG files, not a complete canonical `figures/` directory. The conversation records generation of 24 figures; image-to-filename reconciliation, complete visual review and final insertion remain pending. No source image or paper is modified by this index.
+The current workspace contains 24 generically named PNG files, not a complete canonical `../figures/Fig-...png` directory. The conversation records generation of 24 figures; image-to-filename reconciliation, complete visual review and final insertion remain pending. No source image or paper is modified by this index.
 
 ## 2. Figure catalogue and insertion guidance
 

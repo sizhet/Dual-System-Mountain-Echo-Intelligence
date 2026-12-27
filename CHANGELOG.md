@@ -76,7 +76,7 @@ The research directory now contains 14 documents. Its [reading guide](research/R
 
 ### Changed — Repository organization
 
-The original planning manifest targeted 153 files. The revised target is 156, excluding the planning manifest itself. One discussion was added, and the research directory expanded by two net documents. Several filenames and research responsibilities were refined without changing the counts of other core directories.
+The original planning manifest targeted 153 files. The revised target is 159, excluding the planning manifest itself. One discussion was added, and the research directory expanded by two net documents. Several filenames and research responsibilities were refined without changing the counts of other core directories.
 
 | Directory | Original target | Revised target | Assembly status at changelog preparation |
 |---|---:|---:|---|
@@ -85,13 +85,13 @@ The original planning manifest targeted 153 files. The revised target is 156, ex
 | examples/ | 20 | 20 | 20 files present |
 | extensions/ | 14 | 14 | 14 files present |
 | registry/ | 12 | 12 | 12 files present |
-| research/ | 12 | 14 | 14 files present |
+| research/ | 12 | 16 | 16 files present |
 | discussions/ | 7 | 8 | 8 files present |
 | figures/ | 24 | 24 | Canonical assembly pending |
-| Root release files | 14 | 14 | 8 present including this changelog |
+| Root release files | 15 | 15 | 8 present including this changelog |
 | implementation/ | 1 | 1 | Entry point planned |
 | relay/ | 1 | 1 | Entry point planned |
-| **Total** | **153** | **156** | **Target, not a completed release count** |
+| **Total** | **153** | **159** | **Target, not a completed release count** |
 
 The research high-water-mark document uses the final name `HIGH-WATER-MARKS.md`. The originally combined benchmark and evaluation protocol was separated into `BENCHMARK-DESIGN.md`, `METRICS-AND-EVALUATION.md`, and `EXPERIMENT-PROTOCOL.md`. The actual inventory and research associations are maintained in [README.md](README.md) and [RESEARCH-MAP.md](RESEARCH-MAP.md), rather than inferred from the initial plan.
 
