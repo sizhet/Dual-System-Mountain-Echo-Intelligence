@@ -1,0 +1,23 @@
+Dual-System Mountain-Echo Intelligence (DSMEI)
+
+From Cross-System Localization and Algorithm Refactoring to In-Situ Growth, Emergent Language, and Self-Evolving Intelligence Orchestration
+
+Sizhe Tan | v0.1.0
+
+How can independently organized and growing intelligence systems discover, activate, combine, and improve one another’s intelligence without first unifying their internal structures?
+
+DSMEI extends single-system Mountain-Echo localization into a framework for qualified cross-system interaction. Its architecture combines intelligence handshaking, caller-side perspective mapping, generalized calling drivers, per-node echo qualification, evidence grouping, and residual-driven adaptive recalling. Direct calling is preferred when qualified; bounded Mountain-Echo exploration is used when uncertainty warrants discovery.
+
+A central research direction is the refactoring of existing algorithms into reusable intelligence assets: from algorithm solos to the possibility of self-evolving intelligence symphonies. Rather than replacing established algorithms indiscriminately, DSMEI investigates how their capabilities, applicability, verification methods, and interaction interfaces can be organized for method learning and recursive composition. Potential applications include search and recommendation, supply-demand matching, engineering workflows, resource allocation, and cooperation among AI agents.
+
+The framework further investigates in-situ computation and three-site intelligence growth (caller, responder, and cross-system cooperation); interaction-driven language emergence and structured Brain Unit communication beyond prompts; and explicit–implicit intelligence co-growth through online differential-tree dispatch and offline ANN/Transformer learning. Bidirectional intelligence transfer and mutual assistance are distinguished, with independent qualification required for operational adoption.
+
+DSMEI treats intelligence responsibility discovery, dependency-aware conditional inheritance, and evidence-governed method learning as research objects. Its longer-term horizon is the transition from consuming collective intelligence to producing new collective methods, providing a bridge toward Brain Unit Society Intelligence (BUSI).
+
+The v0.1.0 research collection includes 30 conceptual papers, 18 engineering specifications, 20 illustrative research laboratories, 14 extensions, structured registries, 23 testable hypotheses, and an R0–R4 validation roadmap. The examples illustrate bounded mechanisms; the architectural and comparative claims require further independent experimental qualification. This release does not establish a fully implemented autonomous or self-evolving intelligence system.
+
+Researchers and engineers are invited to contribute counterexamples, reproducible benchmarks, secondary intelligence structures, algorithm refactoring cases, and cross-domain method transfer experiments. Contributions may address individual research residuals without accepting the entire proposed framework.
+
+Repository: https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence
+
+Keywords: Structural Intelligence; Mountain-Echo Search; Cross-System Localization; Intelligence Handshaking; Method Learning; Algorithm Refactoring; In-Situ Intelligence Growth; Emergent Language; Explicit–Implicit Intelligence Co-Growth; Collective Learning.
