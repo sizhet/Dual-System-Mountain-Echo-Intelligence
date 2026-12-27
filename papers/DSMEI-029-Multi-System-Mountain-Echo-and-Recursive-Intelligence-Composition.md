@@ -90,7 +90,7 @@ A Scoring Tree with Uncertainty can represent multiple evaluation perspectives, 
 
 A candidate organization therefore needs both component qualification and composition qualification. The latter tests whether interfaces preserve meaning, execution order is valid, assumptions remain consistent, and the combined result meets the task contract.
 
-See [EXT-004](../extensions/EXT-004-Mountain-Echo-Scoring-Trees-with-Uncertainty.md) for the planned uncertainty-aware scoring extension.
+See [EXT-004](../extensions/EXT-004-Growing-Calling-Path-Intelligence-and-Recursive-Method-Composition.md) for the planned uncertainty-aware scoring extension.
 
 ## 7. Recursive composition and granularity relay
 
@@ -262,11 +262,11 @@ Open residuals include compositional correctness under partial observability, di
 
 Planned engineering relays:
 
-- [SPEC-016 — Dynamic Calling Path and Organization Lifecycle](../specs/SPEC-016-Dynamic-Calling-Path-and-Organization-Lifecycle.md)
-- [SPEC-018 — Permissions, Budgets, Trust and Controlled Proliferation](../specs/SPEC-018-Permissions-Budgets-Trust-and-Controlled-Proliferation.md)
-- [EX-020 — Growing Multi-System Intelligence Ecology](../examples/EX-020-Growing-Multi-System-Intelligence-Ecology.md)
-- [EXT-001 — Multi-System Mountain-Echo and Recursive Composition](../extensions/EXT-001-Multi-System-Mountain-Echo-and-Recursive-Composition.md)
-- [EXT-014 — Toward an Open Ecology of Self-Evolving Intelligence Symphonies](../extensions/EXT-014-Toward-an-Open-Ecology-of-Self-Evolving-Intelligence-Symphonies.md)
+- [SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md](../specs/SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md)
+- [SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md](../specs/SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md)
+- [EX-020-Integrated-DSMEI-Research-Benchmark-and-Open-Evolution-Lab.md](../examples/EX-020-Integrated-DSMEI-Research-Benchmark-and-Open-Evolution-Lab.md)
+- [EXT-001-Generalized-Multi-System-Mountain-Echo-Intelligence.md](../extensions/EXT-001-Generalized-Multi-System-Mountain-Echo-Intelligence.md)
+- [EXT-014-Open-Ended-Intelligence-Evolution-and-DSMEI-Research-Outlook.md](../extensions/EXT-014-Open-Ended-Intelligence-Evolution-and-DSMEI-Research-Outlook.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
 ## 18. Conclusion
