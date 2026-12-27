@@ -273,9 +273,8 @@ Stable responsibility boundaries, open methods, local growth, and outcome-linked
 - [DSMEI-001 — Dual-System Mountain-Echo Intelligence](DSMEI-001-Dual-System-Mountain-Echo-Intelligence.md)
 - [DSMEI-003 — Independent Growing Intelligence Systems](DSMEI-003-Independent-Growing-Intelligence-Systems.md)
 - [DSMEI-007 — Cross-System Perspective Translation Intelligence](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)
-- [SPEC-003 — Seed, Delta, and Residual Interface](../specs/SPEC-003-Seed-Delta-and-Residual-Interface.md)
-- [SPEC-004 — Generalized Calling Driver Schema](../specs/SPEC-004-Generalized-Calling-Driver-Schema.md)
-- [SPEC-017 — Method Learning, Distillation, and Versioning](../specs/SPEC-017-Method-Learning-Distillation-and-Versioning.md)
-- [EX-018 — Delta and Residual Driven Brain Unit Mountain-Echo](../examples/EX-018-Delta-and-Residual-Driven-Brain-Unit-Mountain-Echo.md)
+- [SPEC-003-Seed-Delta-and-Residual-Interface.md](../specs/SPEC-003-Seed-Delta-and-Residual-Interface.md)
+- [SPEC-004-Intelligence-Handshaking-Profile.md](../specs/SPEC-004-Intelligence-Handshaking-Profile.md)
+- [SPEC-017-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution.md](../specs/SPEC-017-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution.md)
+- [EX-018-Multi-System-Competition-Cooperation-and-Collective-Intelligence-Lab.md](../examples/EX-018-Multi-System-Competition-Cooperation-and-Collective-Intelligence-Lab.md)
 
-Planned assets are forward references and may not yet exist in the repository. Related-work comparisons and empirical claims require separate literature review and validation.
