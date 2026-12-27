@@ -21,7 +21,10 @@ The primary research home is DSMEI for qualified cross-system interaction; deepe
 | Comparative experiment | Controlled comparison with strong baselines and reported uncertainty |
 | Open hypothesis | A claim requiring future evidence |
 
-Use the registry evidence maturity vocabulary PROPOSED, ILLUSTRATED and EXPERIMENTALLY_TESTED. The last status must bind a particular claim, experiment, version and scope; it never implies general validity. Qualification remains NOT_ASSESSED unless a separate scoped verification record exists. Lifecycle and operational authority remain independent. The source examples below are evidence candidates; their presence is not proof that all their assertions have been rerun. Only EX-020 is rerun for this ledger.
+Use the registry evidence maturity vocabulary PROPOSED, ILLUSTRATED and EXPERIMENTALLY_TESTED. The last status must bind a particular claim, experiment, version and scope; it never implies general validity. Qualification remains NOT_ASSESSED unless a separate scoped verification record exists. Lifecycle and operational authority remain independent. The source examples below are evidence candidates; their presence is not proof that all their assertions have been rerun. 
+Only EX-020 is rerun for this ledger.
+
+Release preflight regression run (2026-12-27, uploaded snapshot; 34/34 embedded local examples exited successfully).
 
 ## 3. Claim ledger
 

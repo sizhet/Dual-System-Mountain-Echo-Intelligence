@@ -217,6 +217,11 @@ Digital handshaking provides a starting point. Caller-side Perspective Mapping t
 
 The proposed architecture preserves the DSMEI objective: independent systems that can interact economically, compute in situ, grow locally, and develop qualified cross-system intelligence without surrendering their autonomy.
 
+## 15. An Author's Remark
+
+This discussion document DISC-008-Caller-Side-Perspective-Mapping-and-Intelligence-Handshaking.md is written after all papers/DSMEI-### papers.
+To preserve the integrity and research history of these papers, the Caller-Receiver communication style explanation is not injected into these papers.
+
 ---
 
 **Terminology:** MTE = Minimal Threshold Evolution; MET = Method Evolution and Transfer.  
