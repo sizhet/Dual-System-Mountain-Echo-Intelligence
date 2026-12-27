@@ -246,8 +246,6 @@ Open research includes learning when to create a new driver type, discovering eq
 
 ![Beyond Prompt-Based Brain Unit Interaction](../figures/Fig-018-Beyond-Prompt-Based-Brain-Unit-Interaction.png)
 
-*Planned Figure 018. Conceptual architecture: seed generation, alternative driver families, qualified translation, direct calling or discovery, local execution, echo verification, and retention. The figure is a forward reference.*
-
 Related repository assets:
 
 - [DSMEI-006 — Seed to Calling Driver Generation](DSMEI-006-Seed-to-Calling-Driver-Generation.md)
@@ -255,10 +253,10 @@ Related repository assets:
 - [DSMEI-019 — Language as an In-Situ Intelligence Calling Medium](DSMEI-019-Language-as-an-In-Situ-Intelligence-Calling-Medium.md)
 - [DSMEI-021 — Brain Unit Interaction Primitive](DSMEI-021-Mountain-Echo-as-an-AI-Brain-Unit-Interaction-Primitive.md)
 - [DSMEI-023 — Dynamic Calling Path Discovery](DSMEI-023-Dynamic-Calling-Path-Discovery-and-Intelligence-Organization.md)
-- [SPEC-004 — Generalized Calling Driver Schema](../specs/SPEC-004-Generalized-Calling-Driver-Schema.md)
-- [SPEC-005 — Calling Envelope and Echo Envelope](../specs/SPEC-005-Calling-Envelope-and-Echo-Envelope.md)
-- [EX-017 — Prompt-Based versus Structural Interaction](../examples/EX-017-Prompt-Based-versus-Structural-Brain-Unit-Interaction.md)
-- [Calling Driver Type Registry](../registry/CALLING-DRIVER-TYPE-REGISTRY.md)
+- [SPEC-004-Intelligence-Handshaking-Profile.md](../specs/SPEC-004-Intelligence-Handshaking-Profile.md)
+- [SPEC-005-Caller-Side-Perspective-Mapping-and-Translation-Interface.md](../specs/SPEC-005-Caller-Side-Perspective-Mapping-and-Translation-Interface.md)
+- [EX-017-Dynamic-Supply-Demand-Matching-and-Mutual-Mountain-Echo-Lab.md](../examples/EX-017-Dynamic-Supply-Demand-Matching-and-Mutual-Mountain-Echo-Lab.md)
+- [CALLING-DRIVER-REGISTRY.md](../registry/CALLING-DRIVER-REGISTRY.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
 ## 18. Conclusion
