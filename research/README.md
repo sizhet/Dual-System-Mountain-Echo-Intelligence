@@ -127,7 +127,7 @@ A relay may produce a qualified method, a counterexample, a narrower applicabili
 
 ## 9. Reconciliation with the original repository plan
 
-The original [full repository structure](../DSMEI-v0.1.0-Full-Repository-Structure.md) planned twelve research files including README. The current directory has fourteen. The changes are intentional research-organization refinements:
+The original planning manifest (not included in this release) planned twelve core research files including README. The current directory has fourteen. The changes are intentional research-organization refinements:
 
 | Original plan | Current realization | Change |
 |---|---|---|
