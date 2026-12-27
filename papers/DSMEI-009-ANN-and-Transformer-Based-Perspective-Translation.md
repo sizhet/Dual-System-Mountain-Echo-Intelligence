@@ -239,9 +239,9 @@ Minimal Threshold Evolution (MTE) concerns low-threshold structural evolution. M
 - [DSMEI-007 — Cross-System Perspective Translation Intelligence](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)
 - [DSMEI-008 — Differential-Tree-Based Translation and Method Dispatch](DSMEI-008-Differential-Tree-Based-Translation-and-Method-Dispatch.md)
 - [DSMEI-010 — Per-Node Echo Intelligence and Response Qualification](DSMEI-010-Per-Node-Echo-Intelligence-and-Response-Qualification.md)
-- [SPEC-008 — ANN Transformer Translation Training and Inference](../specs/SPEC-008-ANN-Transformer-Translation-Training-and-Inference.md)
-- [EX-010 — Offline ANN Perspective Learning](../examples/EX-010-Offline-ANN-Perspective-Learning.md)
-- [EX-011 — Transformer-Based Localization Driver Generation](../examples/EX-011-Transformer-Based-Localization-Driver-Generation.md)
-- [EXT-010 — ANN Transformer and Differential Tree Co-Evolution](../extensions/EXT-010-ANN-Transformer-and-Differential-Tree-Co-Evolution.md)
+- [SPEC-008-Per-Node-Echo-Intelligence-and-Response-Qualification.md](../specs/SPEC-008-Per-Node-Echo-Intelligence-and-Response-Qualification.md)
+- [EX-010-Growing-Interaction-Protocol-and-Intelligence-Interoperability-Lab.md](../examples/EX-010-Growing-Interaction-Protocol-and-Intelligence-Interoperability-Lab.md)
+- [EX-011-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation-Lab.md](../examples/EX-011-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation-Lab.md)
+- [EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md](../extensions/EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md)
 
 Planned assets are forward references. No experiments, model training, or literature-priority verification were performed for this paper.
