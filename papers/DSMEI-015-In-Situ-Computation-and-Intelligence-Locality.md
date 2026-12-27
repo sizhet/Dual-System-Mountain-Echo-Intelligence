@@ -191,8 +191,6 @@ Three-Site Intelligence Growth distinguishes A-local calling and integration met
 
 ![Three-site intelligence growth](../figures/Fig-014-Three-Site-Intelligence-Growth.png)
 
-*Figure 14. Planned architecture illustration of A-local, B-local and cross-system growth.*
-
 Local experience should be qualified before generalization. Repeated successful methods may be distilled into FIUs or learned models; counterexamples may trigger local differential-tree branching. Global learning is appropriate when authorized evidence supports broader transfer. This is developed further in [DSMEI-016](DSMEI-016-In-Situ-Growth-and-Three-Site-Intelligence-Growth.md).
 
 ## 14. Method Learning, MTE and MET
