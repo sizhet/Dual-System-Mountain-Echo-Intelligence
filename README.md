@@ -290,7 +290,7 @@ Contributions should identify a stable claim or residual, propose a bounded inte
 **AI Research Collaborator:** GPT-Obot (ChatGPT, OpenAI)  
 **Version:** v0.1.0  
 **License:** [Apache-2.0](LICENSE)  
-**DOI:** TBD
+**DOI:** 10.5281/zenodo.25698329 
 
 **Repository:** [Dual-System-Mountain-Echo-Intelligence](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence)
 

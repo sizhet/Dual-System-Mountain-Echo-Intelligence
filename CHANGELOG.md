@@ -16,6 +16,8 @@ This changelog records changes in research understanding, architecture, engineer
 
 ## [0.1.0] — Initial research baseline (release pending)
 
+**DOI:** 10.5281/zenodo.25698329
+
 ### Added — Research foundations
 
 - Generalized single-system Mountain-Echo Search into qualified interactions between independently growing intelligence systems, with potentially non-isomorphic localization structures.

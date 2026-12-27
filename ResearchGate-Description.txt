@@ -20,4 +20,6 @@ Researchers and engineers are invited to contribute counterexamples, reproducibl
 
 Repository: https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence
 
+DOI: 10.5281/zenodo.25698329
+
 Keywords: Structural Intelligence; Mountain-Echo Search; Cross-System Localization; Intelligence Handshaking; Method Learning; Algorithm Refactoring; In-Situ Intelligence Growth; Emergent Language; Explicit–Implicit Intelligence Co-Growth; Collective Learning.
