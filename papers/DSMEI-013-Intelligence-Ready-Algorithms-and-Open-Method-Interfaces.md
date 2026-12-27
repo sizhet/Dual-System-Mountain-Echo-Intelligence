@@ -53,8 +53,6 @@ A stable direct call may remain the best choice for a latency-critical routine. 
 
 ![Existing algorithm refactoring architecture](../figures/Fig-011-Existing-Algorithm-Refactoring-Architecture.png)
 
-*Figure 11. Planned conceptual illustration; not experimental evidence.*
-
 ## 4. Open method interface
 
 An open method interface is a documented, extensible contract rather than a requirement to disclose proprietary source code or local data. It separates method discovery, qualification, execution and evidence interpretation.
@@ -271,5 +269,3 @@ This approach provides a proposed bridge from historical algorithm intelligence 
 - [EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md](../examples/EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md)
 - [EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md](../extensions/EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md)
 - [METHOD-REGISTRY.md](../registry/METHOD-REGISTRY.md)
-
-Some links and the figure reference point to planned repository assets. No implementation, benchmark result, or literature-priority claim is asserted by this paper.
