@@ -43,8 +43,6 @@ The architectural objective is task-qualified partial alignment, not global onto
 
 ![Proposed Cross-System Perspective Translation Unit](../figures/Fig-006-Cross-System-Perspective-Translation-Unit.png)
 
-*Figure 6. Planned conceptual architecture; the illustration is a forward reference, not experimental evidence.*
-
 CPTU has its own input/output contract, method registry, qualification criteria, historical experience, residuals, and learning lifecycle. It is a secondary intelligence structure because it serves the larger DSMEI interaction while retaining an independently evaluable intelligence responsibility.
 
 Its responsibilities include:
@@ -275,10 +273,10 @@ The central research proposition is that perspective translation is not merely a
 ## Related repository assets
 
 - [Independent Growing Intelligence Systems](DSMEI-003-Independent-Growing-Intelligence-Systems.md)
-- [Perspective Translation Interface](../specs/SPEC-006-Cross-System-Perspective-Translation-Interface.md)
-- [Hybrid Translation Control Plane](../specs/SPEC-009-Hybrid-Translation-Control-Plane.md)
-- [Non-Isomorphic Localization Perspectives](../examples/EX-003-Non-Isomorphic-Localization-Perspectives.md)
-- [Hybrid Dispatch and Bidirectional Distillation](../examples/EX-012-Hybrid-Dispatch-and-Bidirectional-Distillation.md)
-- [Perspective Translation Registry](../registry/PERSPECTIVE-TRANSLATION-REGISTRY.md)
+- [Perspective Translation Interface](../specs/SPEC-006-Generalized-Calling-Driver-Interface.md)
+- [Hybrid Translation Control Plane](../specs/SPEC-009-Echo-Integration-Grouping-and-Residual-Localization.md)
+- [Non-Isomorphic Localization Perspectives](../examples/EX-003-Generalized-Calling-Driver-and-Adaptive-Dispatch-Lab.md)
+- [Hybrid Dispatch and Bidirectional Distillation](../examples/EX-012-Recursive-Multi-System-Composition-and-Intelligence-Orchestration-Lab.md)
+- [Perspective Translation Registry](../registry/PERSPECTIVE-REGISTRY.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
