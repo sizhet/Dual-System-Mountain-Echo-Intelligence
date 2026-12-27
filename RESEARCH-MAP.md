@@ -125,3 +125,4 @@ Three priority discriminating experiments are caller versus responder responsibi
 The revised release target is 156 files versus the original 153: 30 papers, 18 specs, 20 examples, 14 extensions, 12 registry files, 14 research files, 8 discussions, 24 figures, 14 root files and two implementation/relay entry files. This is a planned release inventory, not a completion certificate.
 Update this map when identifiers, responsibilities or evidence scope change. Preserve old identifiers or explicit aliases, distinguish semantic changes from metadata changes, and review affected links. Never silently promote a proposed architecture to a validated result.
 For returning researchers and AI messengers, recover the [high-water marks](research/HIGH-WATER-MARKS.md), then review the latest amendment, evidence ledger and unresolved residuals before proposing new work.
+

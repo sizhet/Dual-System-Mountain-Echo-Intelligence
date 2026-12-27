@@ -621,3 +621,4 @@ Insert each figure after the opening conceptual explanation in its primary paper
 Figures support structural localization and communication of research hypotheses. They do not replace specifications, independent experiments or qualification records. Future revisions should preserve stable figure numbers where the research responsibility remains unchanged; materially new topics may receive new numbers. See [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md) and [Comparative Advantages and Limitations](research/COMPARATIVE-ADVANTAGES-AND-LIMITATIONS.md).
 
 **One primary research home, multiple qualified research links.**
+
