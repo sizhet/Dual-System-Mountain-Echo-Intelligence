@@ -47,7 +47,7 @@ The best location for a responsibility is therefore not necessarily the location
 
 This principle is conditional. Small authorized datasets may be cheaper to transfer; centralized execution may simplify consistency and verification; specialized remote resources may be unavailable. Placement must remain a decision subject to evidence.
 
-![Planned Figure 013 — Centralized versus In-Situ Computation](../figures/Fig-013-Centralized-versus-In-Situ-Computation.png)
+![Figure 013 — Centralized versus In-Situ Computation](../figures/Fig-013-Centralized-versus-In-Situ-Computation.png)
 
 ## 4. Intelligence Responsibility Allocation in Mountain-Echo
 
@@ -83,7 +83,7 @@ We propose three logical sites of intelligence growth:
 | B — Responding system | Local localization, response qualification, execution methods, local perspectives, response evidence |
 | X — Cross-system interaction structure | Shared vocabulary, qualified perspective mappings, links, protocols, cooperation methods, organizational templates |
 
-![Planned Figure 014 — Three-Site Intelligence Growth](../figures/Fig-014-Three-Site-Intelligence-Growth.png)
+![Figure 014 — Three-Site Intelligence Growth](../figures/Fig-014-Three-Site-Intelligence-Growth.png)
 
 Site X is a logical relationship structure, not necessarily a third server, a central database, or an independently owned agent. It may be represented by compatible local records, a jointly maintained registry, a governed service, or a combination of these. Some assets may remain private while only their authorized interfaces are shared.
 
@@ -167,7 +167,7 @@ Use controlled changes in data volume, perspective mismatch, new constraints, ne
 
 Separate chronological training and evaluation histories; avoid using future outcomes to qualify earlier decisions. Compare equivalent permissions and task requirements. Use independent ground truth or a separately qualified verifier where feasible. Report uncertainty across repeated runs.
 
-See the planned [EX-007](../examples/EX-007-Centralized-versus-In-Situ-Computation.md), [EX-008](../examples/EX-008-Three-Site-Intelligence-Growth-Laboratory.md), and [SPEC-013](../specs/SPEC-013-In-Situ-Execution-and-Growth-Interface.md).
+See the planned [EX-007](../examples/EX-007-Algorithm-Refactoring-and-Intelligence-Ready-Asset-Lab.md), [EX-008](../examples/EX-008-Interaction-Driven-Language-Growth-and-Semantic-Qualification-Lab.md), and [SPEC-013](../specs/SPEC-013-Brain-Unit-Interaction-Primitives-and-Dynamic-Calling-Paths.md).
 
 ## 13. Testable Discussion Hypotheses
 
@@ -213,8 +213,8 @@ The long-term objective is not merely to distribute existing computation. It is 
 - [DISC-002 — From Algorithm Solos to Intelligence Symphonies](DISC-002-From-Algorithm-Solos-to-Intelligence-Symphonies.md)
 - [DISC-004 — Did Human Language Grow through Mountain-Echo?](DISC-004-Did-Human-Language-Grow-through-Mountain-Echo.md)
 - [DSMEI-025 — Growing Interaction Protocols and Shared Intelligence](../papers/DSMEI-025-Growing-Interaction-Protocols-and-Shared-Intelligence.md)
-- [SPEC-014 — Cross-System Intelligence Retention and Ownership](../specs/SPEC-014-Cross-System-Intelligence-Retention-and-Ownership.md)
-- [EXT-007 — Distributed Control Planes and Intelligence Locality](../extensions/EXT-007-Distributed-Control-Planes-and-Intelligence-Locality.md)
+- [SPEC-014-Growing-Interaction-Protocol-and-Intelligence-Interoperability.md](../specs/SPEC-014-Growing-Interaction-Protocol-and-Intelligence-Interoperability.md)
+- [EXT-007-Algorithm-Refactoring-and-Growing-Intelligence-Ready-Assets.md](../extensions/EXT-007-Algorithm-Refactoring-and-Growing-Intelligence-Ready-Assets.md)
 - [Flow Intelligence Units](https://github.com/sizhet/Flow-Intelligence-Units)
 - [Node CCC Intelligence Inheritance](https://github.com/sizhet/Node-CCC-Intelligence-Inheritance)
 - [Residual and Directional Intelligence](https://github.com/sizhet/Residual-and-Directional-Intelligence)
