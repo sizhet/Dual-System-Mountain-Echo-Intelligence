@@ -77,7 +77,7 @@ The Control Plane authorizes discovery and execution, enforces budgets and selec
 
 ## 5. A bounded organizational lifecycle
 
-![Planned figure: Dynamic Calling Path Discovery](../figures/Fig-019-Dynamic-Calling-Path-Discovery.png)
+![Figure: Dynamic Calling Path Discovery](../figures/Fig-019-Dynamic-Calling-Path-Discovery.png)
 
 *Figure 19: Seed-driven discovery, capability qualification, path composition, execution, verification and retention.*
 
@@ -128,7 +128,7 @@ A residual should first be localized to the smallest plausible responsibility or
 
 ## 9. From temporary organization to FIU
 
-![Planned figure: From Temporary Intelligence Organization to FIU](../figures/Fig-020-From-Temporary-Intelligence-Organization-to-FIU.png)
+![Figure: From Temporary Intelligence Organization to FIU](../figures/Fig-020-From-Temporary-Intelligence-Organization-to-FIU.png)
 
 *Figure 20: Repeated qualified interaction, path retention, method abstraction and FIU distillation.*
 

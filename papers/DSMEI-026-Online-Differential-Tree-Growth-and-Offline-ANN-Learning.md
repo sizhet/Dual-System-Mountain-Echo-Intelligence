@@ -264,4 +264,3 @@ The proposed architecture allows one intelligence responsibility to grow through
 - [EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md](../extensions/EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md)
 - [Research — Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
-Planned figure and companion documents are forward references to be checked during repository release preparation.

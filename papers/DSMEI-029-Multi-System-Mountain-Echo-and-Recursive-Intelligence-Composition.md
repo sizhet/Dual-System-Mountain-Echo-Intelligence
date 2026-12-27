@@ -260,7 +260,7 @@ Multi-agent systems, contract-net coordination, service discovery, hierarchical 
 
 Open residuals include compositional correctness under partial observability, distributed failure recovery, correlated verification, privacy-preserving evidence, cross-system incentive conflicts, interface drift, and the computational limits of responsibility discovery. Higher-granularity wrapping can conceal important assumptions, so diagnostic access and evidence contracts need careful design. Recursive composition should not be treated as proof of open-ended intelligence growth.
 
-Planned engineering relays:
+Engineering relays:
 
 - [SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md](../specs/SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md)
 - [SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md](../specs/SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md)

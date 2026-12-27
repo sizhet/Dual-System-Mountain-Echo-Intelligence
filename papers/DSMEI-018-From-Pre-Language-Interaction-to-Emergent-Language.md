@@ -54,8 +54,6 @@ A signal is qualified only relative to a context, an intended effect, evidence, 
 
 ![Proposed stages of emergent language](../figures/Fig-015-From-Pre-Language-Interaction-to-Emergent-Language.png)
 
-*Figure 15. Planned conceptual illustration; stages are experimental capability levels, not established historical stages.*
-
 | Stage | Candidate capability | Qualification gate |
 |---|---|---|
 | G0 | Pre-language interaction | Observable calling and response under a bounded channel |

@@ -39,8 +39,6 @@ The three translation levels are perspective selection, driver translation, and 
 
 ![Fig-022 — Bidirectional Distillation and Hybrid Control Plane](../figures/Fig-022-Bidirectional-Distillation-and-Hybrid-Control-Plane.png)
 
-*Planned figure: four directed flows between explicit and implicit implementations, governed by an independent verification loop.*
-
 | Flow | Source | Destination | Primary responsibility |
 |---|---|---|---|
 | F1 | Differential tree and verified history | ANN / Transformer | Distill qualified examples and behavior |

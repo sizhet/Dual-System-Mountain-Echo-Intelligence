@@ -9,8 +9,6 @@
 
 ![Residual-driven language and consensus growth](../figures/Fig-017-Residual-Driven-Language-and-Consensus-Growth.png)
 
-*Figure 17. Proposed interaction-driven semantic growth loop. Planned illustration; not experimental evidence.*
-
 ## Abstract
 
 Dual-System Mountain-Echo Intelligence treats language as both a medium and a potentially growing product of interaction between independently organized intelligence systems. This paper investigates how unresolved differences between intended, interpreted, executed, and verified interactions may become seeds of language and method growth. Instead of requiring globally identical representations, the architecture seeks task-qualified alignment through adaptive calling, local response, evidence integration, and bounded semantic revision. Differential trees organize explicit semantic distinctions; learned translation models may propose mappings and generalizations; verification determines whether these proposals deserve retention. Low-cost consensus is formulated as a constrained coordination problem rather than universal agreement or a guarantee of truth. The paper proposes residual types, a qualification loop, three-site retention, a synthetic laboratory, and falsifiable hypotheses. No empirical superiority or historical explanation of human language evolution is claimed.
@@ -225,7 +223,7 @@ Related research includes signaling games, emergent communication, language game
 
 The proposed implementation sequence is a deterministic two-system simulator, typed residual registry, bounded clarification loop, versioned contextual mappings, and independent verification. Add learned translation only after the explicit baseline is measurable. Third-system inheritance and recursive cooperation are later experiments.
 
-Planned companion assets:
+Companion assets:
 
 - [EX-015-End-to-End-DSMEI-Integrated-MVP-Lab.md](../examples/EX-015-End-to-End-DSMEI-Integrated-MVP-Lab.md)
 - [EX-016-Cross-Domain-DSMEI-Application-and-Algorithm-Refactoring-Lab.md](../examples/EX-016-Cross-Domain-DSMEI-Application-and-Algorithm-Refactoring-Lab.md)

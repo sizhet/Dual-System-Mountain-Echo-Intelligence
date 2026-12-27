@@ -324,4 +324,3 @@ The research direction is from intelligence interaction to intelligence producti
 
 ---
 
-**Release note:** This paper concludes the thirty-paper core series. Planned figures, registry identifiers, cross-references, and formal related-work citations require repository-level release verification. All experiments and performance hypotheses remain prospective.
