@@ -67,7 +67,7 @@ An invocation returns a typed outcome containing the result when available, qual
 
 A responsibility can have several candidate methods; a method can serve several responsibilities. The registry must support this many-to-many relationship rather than force each algorithm into a single permanent category.
 
-See [DSMEI-013](DSMEI-013-Intelligence-Ready-Algorithms-and-Open-Method-Interfaces.md) and [SPEC-012](../specs/SPEC-012-Intelligence-Ready-Algorithm-Adapter.md) for the planned interface elaboration.
+See [DSMEI-013](DSMEI-013-Intelligence-Ready-Algorithms-and-Open-Method-Interfaces.md) and [SPEC-012](../specs/SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md) for the planned interface elaboration.
 
 ## 5. Refactoring Within the Mountain-Echo Skeleton
 
@@ -160,7 +160,7 @@ A human or LLM may initially generate such proposals. Explicit registries and di
 
 The learning target is not merely the production of adapter code. It includes the ability to discover which responsibilities should be exposed, what must remain local, when a wrapper is sufficient, and when deeper redesign is justified.
 
-Autonomous promotion is not assumed. Security-sensitive or authority-changing adapters require independent review and explicit authorization. See [EXT-006](../extensions/EXT-006-Autonomous-Algorithm-Refactoring-Method-Learning.md).
+Autonomous promotion is not assumed. Security-sensitive or authority-changing adapters require independent review and explicit authorization. See [EXT-006](../extensions/EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md).
 
 ## 11. Reference Execution Skeleton
 
@@ -239,7 +239,7 @@ Begin with a small synthetic supply-demand environment and a handful of existing
 
 Subsequent work should investigate learnable responsibility discovery, hybrid explicit–implicit dispatch, cross-system ownership of refactored methods, FIU packaging of reusable compositions, and recursive organization under bounded resources. A failed experiment is valuable evidence for narrowing the applicability of the framework.
 
-Related planned assets: [EX-005](../examples/EX-005-Refactoring-Existing-Search-and-Recommendation-Algorithms.md), [EX-006](../examples/EX-006-Algorithm-Solo-versus-Coordinated-Algorithm-Symphony.md), [DSMEI-014](DSMEI-014-From-Algorithm-Solos-to-Self-Evolving-Intelligence-Symphonies.md), and [ALGORITHM-REFACTORING-REGISTRY](../registry/ALGORITHM-REFACTORING-REGISTRY.md).
+Related planned assets: [EX-005](../examples/EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md), [EX-006](../examples/EX-006-In-Situ-Computation-and-Three-Site-Intelligence-Growth-Lab.md), [DSMEI-014](DSMEI-014-From-Algorithm-Solos-to-Self-Evolving-Intelligence-Symphonies.md), and [METHOD-REGISTRY.md](../registry/METHOD-REGISTRY.md).
 
 ## 16. Conclusion
 
