@@ -263,9 +263,9 @@ Related repository assets:
 - [DSMEI-021 — Mountain-Echo as an AI Brain Unit Interaction Primitive](DSMEI-021-Mountain-Echo-as-an-AI-Brain-Unit-Interaction-Primitive.md)
 - [DSMEI-022 — Beyond Prompts](DSMEI-022-Beyond-Prompts-Generalized-Structural-Calling-Drivers.md)
 - [DSMEI-024 — From Agentic Interaction to Growing FIU Ecology](DSMEI-024-From-Agentic-Interaction-to-Growing-FIU-Ecology.md)
-- [SPEC-016 — Dynamic Calling Path and Organization Lifecycle](../specs/SPEC-016-Dynamic-Calling-Path-and-Organization-Lifecycle.md)
-- [EX-019 — Dynamic Calling Path Discovery and FIU Retention](../examples/EX-019-Dynamic-Calling-Path-Discovery-and-FIU-Retention.md)
-- [EXT-011 — Dynamic Discovery of Intelligence Responsibilities](../extensions/EXT-011-Dynamic-Discovery-of-Intelligence-Responsibilities.md)
+- [SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md](../specs/SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md)
+- [EX-019-Growing-Cooperation-Methods-and-Collective-Learning-Lab.md](../examples/EX-019-Growing-Cooperation-Methods-and-Collective-Learning-Lab.md)
+- [EXT-011-Dynamic-Supply-Demand-Matching-and-Mutual-Intelligence-Evolution.md](../extensions/EXT-011-Dynamic-Supply-Demand-Matching-and-Mutual-Intelligence-Evolution.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
 These relative references include forward references to planned assets.
