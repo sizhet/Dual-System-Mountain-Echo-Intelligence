@@ -34,9 +34,7 @@ The architecture separates three principal intelligence responsibilities, corres
 
 These are logical responsibilities, not mandatory physical services. A small implementation may combine them in one process; a large implementation may distribute each across several Brain Units. The receiving system may delegate perspective translation to a qualified Cross-System Perspective Translation Unit (CPTU), subject to permissions and version compatibility.
 
-![Planned generalized interaction loop](../figures/Fig-005-Generalized-Calling-Echo-and-Recalling-Loop.png)
-
-*Figure 5. Planned illustration of the generalized Calling–Echo–Recalling loop. The figure is a forward reference to a repository asset yet to be generated.*
+![Generalized interaction loop](../figures/Fig-005-Generalized-Calling-Echo-and-Recalling-Loop.png)
 
 ## 3. Formal Interaction Model
 
@@ -103,9 +101,7 @@ An eligible node interprets the local driver, checks applicability, invokes its 
 
 Silence, timeout, and missing echoes are transport or coverage conditions, not negative evidence. A node may return a compact evidence reference rather than moving its complete local intelligence assets.
 
-![Planned per-node echo architecture](../figures/Fig-009-Per-Node-Echo-Intelligence-and-Qualification.png)
-
-*Figure 9. Planned per-node interpretation, qualification, local execution, and echo generation.*
+![Per-node echo architecture](../figures/Fig-009-Per-Node-Echo-Intelligence-and-Qualification.png)
 
 ## 8. Phase C1 — Echo Integration and Grouping
 
@@ -132,9 +128,7 @@ A recalling method may preserve the original driver and express only its Delta. 
 
 Recalling must not silently relax hard constraints, change the principal's objective, or extend permissions. The caller records the reason for each revision and distinguishes a newly proposed goal from an authorized goal.
 
-![Planned adaptive recalling architecture](../figures/Fig-010-Echo-Integration-and-Adaptive-Recalling.png)
-
-*Figure 10. Planned echo grouping, residual isolation, and adaptive recalling.*
+![Adaptive recalling architecture](../figures/Fig-010-Echo-Integration-and-Adaptive-Recalling.png)
 
 ## 10. Generalized Calling and Echo Envelopes
 
@@ -175,7 +169,7 @@ echo:
 
 Production interfaces require authentication, replay protection, expiry, idempotency, version negotiation, and authorization enforcement at the receiver. A permission reference supplied by a caller is not itself proof of permission. Sensitive evidence references require access controls.
 
-See the planned [SPEC-005](../specs/SPEC-005-Calling-Envelope-and-Echo-Envelope.md).
+See the planned [SPEC-005](../specs/SPEC-005-Caller-Side-Perspective-Mapping-and-Translation-Interface.md).
 
 ## 11. Dual-Sided Control and Termination
 
@@ -300,8 +294,7 @@ The generalized Calling–Echo–Recalling architecture provides a candidate str
 - [DSMEI-010 — Per-Node Echo Intelligence](DSMEI-010-Per-Node-Echo-Intelligence-and-Response-Qualification.md)
 - [DSMEI-011 — Echo Integration and Adaptive Recalling](DSMEI-011-Echo-Integration-Grouping-and-Adaptive-Recalling.md)
 - [SPEC-001 — Reference Architecture](../specs/SPEC-001-DSMEI-Reference-Architecture.md)
-- [SPEC-018 — Permissions, Budgets, Trust, and Controlled Proliferation](../specs/SPEC-018-Permissions-Budgets-Trust-and-Controlled-Proliferation.md)
-- [EX-004 — Adaptive Granularity and Perspective Recalling](../examples/EX-004-Adaptive-Granularity-and-Perspective-Recalling.md)
-- [Research — Benchmark and Evaluation Protocol](../research/BENCHMARK-AND-EVALUATION-PROTOCOL.md)
-
+- [SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md](../specs/SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md)
+- [EX-004-Per-Node-Echo-Intelligence-and-Response-Qualification-Lab.md](../examples/EX-004-Per-Node-Echo-Intelligence-and-Response-Qualification-Lab.md)
+- [BENCHMARK-DESIGN.md](../research/BENCHMARK-DESIGN.md)
 Links to later repository assets are intentional forward references in the v0.1.0 development sequence.
