@@ -118,7 +118,7 @@ The following illustrative request separates intent from execution authority. Th
 
 A response may include call and node identifiers, method version, execution site, qualification status, evidence references, freshness, uncertainty, resource usage and residuals. The response must distinguish POSITIVE, PARTIAL, NEGATIVE, UNKNOWN, NOT_UNDERSTOOD, NOT_AUTHORIZED and DEFERRED. Silence or timeout is a transport observation, not a negative finding.
 
-See [SPEC-013](../specs/SPEC-013-In-Situ-Execution-and-Growth-Interface.md) for the planned interface specification and [DSMEI-010](DSMEI-010-Per-Node-Echo-Intelligence-and-Response-Qualification.md) for the response responsibility.
+See [SPEC-013](../specs/SPEC-013-Brain-Unit-Interaction-Primitives-and-Dynamic-Calling-Paths.md) for the planned interface specification and [DSMEI-010](DSMEI-010-Per-Node-Echo-Intelligence-and-Response-Qualification.md) for the response responsibility.
 
 ## 9. Existing Algorithms as Local Intelligence Assets
 
@@ -243,8 +243,8 @@ Intelligence locality extends the placement question beyond raw data to the pers
 - [DSMEI-003 — Independent Growing Intelligence Systems](DSMEI-003-Independent-Growing-Intelligence-Systems.md)
 - [DSMEI-005 — Generalized Calling, Echo, and Recalling Architecture](DSMEI-005-Generalized-Calling-Echo-and-Recalling-Architecture.md)
 - [DSMEI-013 — Intelligence-Ready Algorithms](DSMEI-013-Intelligence-Ready-Algorithms-and-Open-Method-Interfaces.md)
-- [EX-007 — Centralized versus In-Situ Computation](../examples/EX-007-Centralized-versus-In-Situ-Computation.md)
-- [EXT-007 — Distributed Control Planes and Intelligence Locality](../extensions/EXT-007-Distributed-Control-Planes-and-Intelligence-Locality.md)
-- [Benchmark and Evaluation Protocol](../research/BENCHMARK-AND-EVALUATION-PROTOCOL.md)
+- [EX-007-Algorithm-Refactoring-and-Intelligence-Ready-Asset-Lab.md](../examples/EX-007-Algorithm-Refactoring-and-Intelligence-Ready-Asset-Lab.md)
+- [EXT-007-Algorithm-Refactoring-and-Growing-Intelligence-Ready-Assets.md](../extensions/EXT-007-Algorithm-Refactoring-and-Growing-Intelligence-Ready-Assets.md)
+- [BENCHMARK-DESIGN.md](../research/BENCHMARK-DESIGN.md)
 
 Repository links include planned assets. No implementation or empirical results are claimed in this release draft.
