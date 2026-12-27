@@ -239,7 +239,7 @@ The guiding research sequence is:
 
 The intended outcome is an open research framework in which intelligence responsibilities can be discovered, isolated, implemented, verified, and progressively evolved. Whether this produces superior systems, and under which conditions, is the central empirical question for the subsequent Relay Pieces.
 
-## Planned companion documents
+## Companion documents
 
 - [DSMEI-002 — From Single-System Search to Cross-System Interaction](DSMEI-002-From-Single-System-Search-to-Cross-System-Interaction.md)
 - [DSMEI-007 — Cross-System Perspective Translation Intelligence](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)

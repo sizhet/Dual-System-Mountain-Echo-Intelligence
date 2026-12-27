@@ -60,7 +60,7 @@ New Seed <- Residual / Decision <- 33C <- Echoes
 
 The skeleton is intended to remain stable enough to support interchangeable methods. It must nevertheless allow direct calls when a qualified interface already exists. Discovery is justified by uncertainty or unresolved responsibilities, not by the mere availability of a Mountain-Echo mechanism.
 
-![Planned DSMEI overview](../figures/Fig-001-DSMEI-Overview.png)
+![DSMEI overview](../figures/Fig-001-DSMEI-Overview.png)
 
 ## 4. First extension: algorithm refactoring rather than replacement
 
@@ -170,7 +170,7 @@ This is the proposed Granularity Relay. It must preserve provenance, authority, 
 
 The research direction is an open ecology capable of creating, repairing, simplifying, merging, and retiring organizations. Recursion is a capability, not an obligation. Unbounded discovery, circular dependencies, and redundant structures are failure modes rather than evidence of intelligence growth.
 
-![Planned recursive intelligence ecology](../figures/Fig-023-Recursive-Multi-System-Intelligence-Ecology.png)
+![Recursive intelligence ecology](../figures/Fig-023-Recursive-Multi-System-Intelligence-Ecology.png)
 
 ## 12. Research high-water marks and evidence boundaries
 
@@ -227,7 +227,7 @@ This is an illustrative break-even condition, not a complete optimization model.
 
 Experiments should compare equivalent tasks and resource budgets, report end-to-end success and failure modes, separate training from evaluation, and use controlled delta experiments and ablations. A no-change baseline is essential. Negative findings should be retained as useful research assets.
 
-![Planned MVP roadmap](../figures/Fig-024-DSMEI-MVP-Roadmap-and-Research-Horizons.png)
+![MVP roadmap](../figures/Fig-024-DSMEI-MVP-Roadmap-and-Research-Horizons.png)
 
 ## 15. Reflection on the research process
 

@@ -28,7 +28,7 @@ Isolation is functional, not necessarily physical: the responsibility may be imp
 
 ## 3. Cross-System Perspective Translation Unit (CPTU)
 
-![Planned Figure 006 — Cross-System Perspective Translation Unit](../figures/Fig-006-Cross-System-Perspective-Translation-Unit.png)
+![Figure 006 — Cross-System Perspective Translation Unit](../figures/Fig-006-Cross-System-Perspective-Translation-Unit.png)
 
 The proposed CPTU receives a driver, task context and relevant knowledge of the responding system. Its output is a set of candidate local perspectives and translated drivers:
 
@@ -58,7 +58,7 @@ The three levels need not be implemented together. A reliable L1 mapping may alr
 
 ## 5. Small-data differential-tree translation
 
-![Planned Figure 007 — Small-Data Differential Tree Dispatch](../figures/Fig-007-Small-Data-Differential-Tree-Dispatch.png)
+![Figure 007 — Small-Data Differential Tree Dispatch](../figures/Fig-007-Small-Data-Differential-Tree-Dispatch.png)
 
 A differential tree can organize explicit methods by conditions that distinguish their applicability. Its leaves need not store fixed answers; they can reference qualified translation methods, local algorithms, adapters or candidate generation procedures.
 
@@ -79,7 +79,7 @@ The small-data advantage is a hypothesis, not a universal property of trees. Poo
 
 ## 6. Offline ANN and Transformer learning
 
-![Planned Figure 008 — Offline ANN and Transformer Translation Learning](../figures/Fig-008-Offline-ANN-and-Transformer-Translation-Learning.png)
+![Figure 008 — Offline ANN and Transformer Translation Learning](../figures/Fig-008-Offline-ANN-and-Transformer-Translation-Learning.png)
 
 When enough qualified historical interaction experience accumulates, statistical learning becomes another possible implementation of CPTU. The training object should be an outcome-linked interaction record rather than merely a pair of expressions:
 
@@ -99,7 +99,7 @@ Evaluation must separate training and test entities and, where appropriate, use 
 
 ## 7. Fast local growth and slow global learning
 
-![Planned Figure 021 — Online Tree Growth and Offline ANN Learning](../figures/Fig-021-Online-Tree-Growth-and-Offline-ANN-Learning.png)
+![Figure 021 — Online Tree Growth and Offline ANN Learning](../figures/Fig-021-Online-Tree-Growth-and-Offline-ANN-Learning.png)
 
 The two implementations support different learning timescales. An explicit differential tree may retain a qualified local exception immediately after a bounded experiment. An offline model can aggregate larger collections of qualified experience and learn recurring relationships across cases.
 
@@ -113,7 +113,7 @@ The local system retains current versions, applicability boundaries and unresolv
 
 ## 8. Four directed flows of explicit–implicit co-growth
 
-![Planned Figure 022 — Bidirectional Distillation and Hybrid Control Plane](../figures/Fig-022-Bidirectional-Distillation-and-Hybrid-Control-Plane.png)
+![Figure 022 — Bidirectional Distillation and Hybrid Control Plane](../figures/Fig-022-Bidirectional-Distillation-and-Hybrid-Control-Plane.png)
 
 | Flow | Direction | Responsibility |
 |---|---|---|
