@@ -247,7 +247,7 @@ Stable primitive identity does not require frozen implementation. Add a version 
 
 ## 10. Registry interfaces and open residuals
 
-Related registries: [Concept](CONCEPT-REGISTRY.md), [Structure](INTELLIGENCE-STRUCTURE-REGISTRY.md), [Method](METHOD-REGISTRY.md), [Perspective](PERSPECTIVE-REGISTRY.md). Planned companion records: IHP-REGISTRY.md, CALLING-DRIVER-REGISTRY.md, ECHO-CONTRACT-REGISTRY.md, INTELLIGENCE-DEPENDENCY-GRAPH-REGISTRY.md and QUALIFICATION-AND-EVIDENCE-REGISTRY.md. Machine-readable projection is deferred to DSMEI-REGISTRY.json.
+Related registries: [Concept](CONCEPT-REGISTRY.md), [Structure](INTELLIGENCE-STRUCTURE-REGISTRY.md), [Method](METHOD-REGISTRY.md), [Perspective](PERSPECTIVE-REGISTRY.md). Companion records: IHP-REGISTRY.md, CALLING-DRIVER-REGISTRY.md, ECHO-CONTRACT-REGISTRY.md, INTELLIGENCE-DEPENDENCY-GRAPH-REGISTRY.md and QUALIFICATION-AND-EVIDENCE-REGISTRY.md. Machine-readable projection is deferred to DSMEI-REGISTRY.json.
 
 Open residuals include minimal bootstrap semantics, cross-system identity trust, incompatible protocol versions, privacy-preserving evidence, multi-party commitments, revocation propagation under partitions, and learning new primitives without semantic drift. DSMEI owns qualified interaction contracts; BUSI is the related research home for growing partner intelligence and collective organization. SISL, MET, NCII, FIU and EFI provide complementary research responsibilities, not automatically qualified dependencies.
 

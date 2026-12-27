@@ -97,7 +97,7 @@ The revised release assembly targets the following inventory, reflecting changes
 | Root files | 14 | Navigation, citation, release, and research continuity |
 | `implementation/` | 1 | Implementation entry point |
 | `relay/` | 1 | Research relay entry point |
-| **Total** | **156** | **Planned assembled release** |
+| **Total** | **156** | **Assembled release** |
 
 The seven core text directories contain 116 files. The initial plan of 153 files was expanded by one discussion and two research documents. The final release inventory must be reconciled against the tagged repository, including canonical figure filenames and any additional release assets.
 

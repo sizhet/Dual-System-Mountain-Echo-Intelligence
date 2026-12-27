@@ -96,8 +96,8 @@ The initial planning manifest proposed 153 files. The revised target is 156, exc
 | discussions/ | 8 | Research provenance and amendments |
 | figures/ | 24 | Conceptual visual assets |
 | root | 14 | Navigation and release assets |
-| implementation/ | 1 | Planned implementation entry |
-| relay/ | 1 | Planned contribution entry |
+| implementation/ | 1 | Implementation entry |
+| relay/ | 1 | Contribution entry |
 | **Total target** | **156** | Not a completed release count |
 
 The specifications, examples, extensions and registry were reorganized without increasing their counts. Numeric IDs alone must not be used to resolve links from the original plan: several IDs now designate different responsibilities. Research changes include `HIGH-WATER-MARKS.md` replacing `RESEARCH-HIGH-WATER-MARKS.md`, and the original combined benchmark protocol being separated into benchmark design, metrics and experiment protocol. DISC-008 records the caller-side responsibility amendment.
