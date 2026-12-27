@@ -267,9 +267,9 @@ This approach provides a proposed bridge from historical algorithm intelligence 
 - [DSMEI-005 — Generalized Calling, Echo, and Recalling Architecture](DSMEI-005-Generalized-Calling-Echo-and-Recalling-Architecture.md)
 - [DSMEI-012 — From Algorithm Replacement to Algorithm Refactoring](DSMEI-012-From-Algorithm-Replacement-to-Algorithm-Refactoring.md)
 - [DSMEI-014 — From Algorithm Solos to Self-Evolving Intelligence Symphonies](DSMEI-014-From-Algorithm-Solos-to-Self-Evolving-Intelligence-Symphonies.md)
-- [SPEC-012 — Intelligence-Ready Algorithm Adapter](../specs/SPEC-012-Intelligence-Ready-Algorithm-Adapter.md)
-- [EX-005 — Refactoring Existing Search and Recommendation Algorithms](../examples/EX-005-Refactoring-Existing-Search-and-Recommendation-Algorithms.md)
-- [EXT-006 — Autonomous Algorithm Refactoring Method Learning](../extensions/EXT-006-Autonomous-Algorithm-Refactoring-Method-Learning.md)
-- [Algorithm Refactoring Registry](../registry/ALGORITHM-REFACTORING-REGISTRY.md)
+- [SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md](../specs/SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md)
+- [EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md](../examples/EX-005-Echo-Integration-Grouping-and-Residual-Localization-Lab.md)
+- [EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md](../extensions/EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md)
+- [METHOD-REGISTRY.md](../registry/METHOD-REGISTRY.md)
 
 Some links and the figure reference point to planned repository assets. No implementation, benchmark result, or literature-priority claim is asserted by this paper.
