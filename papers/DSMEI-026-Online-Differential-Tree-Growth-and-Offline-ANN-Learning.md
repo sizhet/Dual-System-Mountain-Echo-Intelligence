@@ -258,10 +258,10 @@ The proposed architecture allows one intelligence responsibility to grow through
 - [DSMEI-008 — Differential Tree Based Translation and Method Dispatch](DSMEI-008-Differential-Tree-Based-Translation-and-Method-Dispatch.md)
 - [DSMEI-009 — ANN and Transformer Based Perspective Translation](DSMEI-009-ANN-and-Transformer-Based-Perspective-Translation.md)
 - [DSMEI-027 — Bidirectional Distillation and Hybrid Translation Intelligence](DSMEI-027-Bidirectional-Distillation-and-Hybrid-Translation-Intelligence.md)
-- [SPEC-009 — Hybrid Translation Control Plane](../specs/SPEC-009-Hybrid-Translation-Control-Plane.md)
-- [EX-012 — Hybrid Dispatch and Bidirectional Distillation](../examples/EX-012-Hybrid-Dispatch-and-Bidirectional-Distillation.md)
-- [EX-013 — New Perspective Adaptation and Online Growth](../examples/EX-013-New-Perspective-Adaptation-and-Online-Growth.md)
-- [EXT-010 — ANN, Transformer and Differential Tree Co-Evolution](../extensions/EXT-010-ANN-Transformer-and-Differential-Tree-Co-Evolution.md)
+- [SPEC-009-Echo-Integration-Grouping-and-Residual-Localization.md](../specs/SPEC-009-Echo-Integration-Grouping-and-Residual-Localization.md)
+- [EX-012-Recursive-Multi-System-Composition-and-Intelligence-Orchestration-Lab.md](../examples/EX-012-Recursive-Multi-System-Composition-and-Intelligence-Orchestration-Lab.md)
+- [EX-013-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution-Lab.md](../examples/EX-013-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution-Lab.md)
+- [EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md](../extensions/EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md)
 - [Research — Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
 Planned figure and companion documents are forward references to be checked during repository release preparation.
