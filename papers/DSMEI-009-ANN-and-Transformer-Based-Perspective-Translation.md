@@ -244,4 +244,3 @@ Minimal Threshold Evolution (MTE) concerns low-threshold structural evolution. M
 - [EX-011-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation-Lab.md](../examples/EX-011-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation-Lab.md)
 - [EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md](../extensions/EXT-010-Echo-Integration-Scoring-Trees-and-Uncertainty-Aware-Intelligence.md)
 
-Planned assets are forward references. No experiments, model training, or literature-priority verification were performed for this paper.
