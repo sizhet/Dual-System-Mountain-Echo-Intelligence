@@ -22,8 +22,6 @@ Minimal Threshold Evolution (MTE) motivates preserving the existing Mountain-Ech
 
 ![Seed-to-Calling-Driver Generation](../figures/Fig-004-Seed-to-Calling-Driver-Generation.png)
 
-*Figure 004. Proposed separation of seed formation and calling-driver generation. Planned illustration.*
-
 ## 2. Seed, Driver, and Method Are Different Objects
 
 A **Seed** records a reason or opportunity for interaction. It is not necessarily a query, a method, or an instruction to execute an action.
@@ -129,8 +127,6 @@ System B's per-node intelligence evaluates candidates in situ and returns qualif
 System A integrates echoes by grouping compatible evidence, identifying conflicts, evaluating relevance, and detecting residuals. A further call may alter perspective, granularity, scope, or method. A change in the actual goal requires appropriate authorization rather than silent goal substitution.
 
 ![Generalized Calling-Echo and Recalling Loop](../figures/Fig-005-Generalized-Calling-Echo-and-Recalling-Loop.png)
-
-*Figure 005. Proposed iterative interaction architecture. Planned illustration.*
 
 A stopping decision may follow sufficient evidence, exhausted budget, declining expected information value, repeated equivalent responses, or an unresolved permission boundary. A successful search is not equivalent to a successful transaction or verified cooperation outcome.
 
@@ -248,10 +244,10 @@ The following are planned or existing repository-relative assets; their presence
 - [DSMEI-003 — Independent Growing Intelligence Systems](DSMEI-003-Independent-Growing-Intelligence-Systems.md)
 - [DSMEI-005 — Generalized Calling-Echo and Recalling Architecture](DSMEI-005-Generalized-Calling-Echo-and-Recalling-Architecture.md)
 - [DSMEI-006 — Seed-to-Calling-Driver Generation](DSMEI-006-Seed-to-Calling-Driver-Generation.md)
-- [SPEC-003 — Seed, Delta and Residual Interface](../specs/SPEC-003-Seed-Delta-and-Residual-Interface.md)
-- [SPEC-004 — Generalized Calling Driver Schema](../specs/SPEC-004-Generalized-Calling-Driver-Schema.md)
-- [SPEC-018 — Permissions, Budgets, Trust and Controlled Proliferation](../specs/SPEC-018-Permissions-Budgets-Trust-and-Controlled-Proliferation.md)
-- [EX-018 — Delta and Residual Driven Brain Unit Mountain-Echo](../examples/EX-018-Delta-and-Residual-Driven-Brain-Unit-Mountain-Echo.md)
+- [SPEC-003-Seed-Delta-and-Residual-Interface.md](../specs/SPEC-003-Seed-Delta-and-Residual-Interface.md)
+- [SPEC-004-Intelligence-Handshaking-Profile.md](../specs/SPEC-004-Intelligence-Handshaking-Profile.md)
+- [SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md](../specs/SPEC-018-Integrated-Validation-Governance-and-Evolution-Control.md)
+- [EX-018-Multi-System-Competition-Cooperation-and-Collective-Intelligence-Lab.md](../examples/EX-018-Multi-System-Competition-Cooperation-and-Collective-Intelligence-Lab.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
 Related technical traditions for subsequent literature review include event-driven architectures, active learning, service discovery, multi-agent coordination, and adaptive workflow systems. This paper does not assert novelty over those traditions without a dedicated literature comparison.
