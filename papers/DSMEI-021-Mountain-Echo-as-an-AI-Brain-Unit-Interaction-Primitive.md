@@ -36,8 +36,6 @@ Independent growth means that a unit may revise its own qualified methods and st
 
 ![Conceptual architecture of structural Brain Unit interaction](../figures/Fig-018-Beyond-Prompt-Based-Brain-Unit-Interaction.png)
 
-*Figure 18. Planned conceptual illustration; not empirical evidence.*
-
 A Mountain-Echo interaction comprises four responsibilities:
 
 | Responsibility | Function |
@@ -243,10 +241,10 @@ The intended progression is from isolated capabilities to qualified interaction,
 - [DSMEI-005 — Generalized Calling-Echo and Recalling Architecture](DSMEI-005-Generalized-Calling-Echo-and-Recalling-Architecture.md)
 - [DSMEI-016 — In-Situ Growth and Three-Site Intelligence Growth](DSMEI-016-In-Situ-Growth-and-Three-Site-Intelligence-Growth.md)
 - [DSMEI-022 — Beyond Prompts](DSMEI-022-Beyond-Prompts-Generalized-Structural-Calling-Drivers.md)
-- [SPEC-015 — Brain Unit and FIU Interaction Protocol](../specs/SPEC-015-Brain-Unit-and-FIU-Interaction-Protocol.md)
-- [EX-017 — Prompt-Based versus Structural Brain Unit Interaction](../examples/EX-017-Prompt-Based-versus-Structural-Brain-Unit-Interaction.md)
-- [EX-018 — Delta and Residual Driven Brain Unit Mountain-Echo](../examples/EX-018-Delta-and-Residual-Driven-Brain-Unit-Mountain-Echo.md)
-- [EX-019 — Dynamic Calling Path Discovery and FIU Retention](../examples/EX-019-Dynamic-Calling-Path-Discovery-and-FIU-Retention.md)
+- [SPEC-015-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md](../specs/SPEC-015-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md)
+- [EX-017-Dynamic-Supply-Demand-Matching-and-Mutual-Mountain-Echo-Lab.md](../examples/EX-017-Dynamic-Supply-Demand-Matching-and-Mutual-Mountain-Echo-Lab.md)
+- [EX-018-Multi-System-Competition-Cooperation-and-Collective-Intelligence-Lab.md](../examples/EX-018-Multi-System-Competition-Cooperation-and-Collective-Intelligence-Lab.md)
+- [EX-019-Growing-Cooperation-Methods-and-Collective-Learning-Lab.md](../examples/EX-019-Growing-Cooperation-Methods-and-Collective-Learning-Lab.md)
 - [Research hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
 Repository links and figures include planned forward references. This paper is a research design, not a report of completed experiments.
