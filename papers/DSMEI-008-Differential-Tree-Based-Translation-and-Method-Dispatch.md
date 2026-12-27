@@ -34,8 +34,6 @@ CPTU may propose a localization method but does not automatically acquire author
 
 ![Small-data differential-tree dispatch](../figures/Fig-007-Small-Data-Differential-Tree-Dispatch.png)
 
-*Figure 1. Proposed organization of explicit translation intelligence. Planned figure; not an experimental result.*
-
 ## 3. From correspondence to method organization
 
 A simple mapping might associate `portable_work` with `mass_kg`. This is useful but incomplete. Portability may also involve battery endurance, charger mass, or connectivity. The relevant target perspectives depend on context and the intended operation.
@@ -277,9 +275,9 @@ Differential-tree-based translation offers a proposed path from a few explicit, 
 
 - [DSMEI-007 — Cross-System Perspective Translation Intelligence](DSMEI-007-Cross-System-Perspective-Translation-Intelligence.md)
 - [DSMEI-009 — ANN and Transformer-Based Perspective Translation](DSMEI-009-ANN-and-Transformer-Based-Perspective-Translation.md)
-- [SPEC-007 — Differential Tree Translation and Dispatch](../specs/SPEC-007-Differential-Tree-Translation-and-Dispatch.md)
-- [EX-009 — Small-Data Differential Tree Translation](../examples/EX-009-Small-Data-Differential-Tree-Translation.md)
-- [EX-013 — New Perspective Adaptation and Online Growth](../examples/EX-013-New-Perspective-Adaptation-and-Online-Growth.md)
+- [SPEC-007-Calling-Control-Plane-and-Adaptive-Dispatch.md](../specs/SPEC-007-Calling-Control-Plane-and-Adaptive-Dispatch.md)
+- [EX-009-Brain-Unit-Interaction-Primitives-and-Dynamic-Calling-Paths-Lab.md](../examples/EX-009-Brain-Unit-Interaction-Primitives-and-Dynamic-Calling-Paths-Lab.md)
+- [EX-013-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution-Lab.md](../examples/EX-013-Intelligence-Responsibility-Discovery-and-Secondary-Structure-Evolution-Lab.md)
 - [Method Registry](../registry/METHOD-REGISTRY.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
