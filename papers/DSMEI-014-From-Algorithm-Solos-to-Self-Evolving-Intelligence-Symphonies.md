@@ -227,10 +227,10 @@ The next research step is to examine where such computation and growth should oc
 
 - [DSMEI-005 — Generalized Calling, Echo, and Recalling Architecture](DSMEI-005-Generalized-Calling-Echo-and-Recalling-Architecture.md)
 - [DSMEI-015 — In-Situ Computation and Intelligence Locality](DSMEI-015-In-Situ-Computation-and-Intelligence-Locality.md)
-- [SPEC-012 — Intelligence-Ready Algorithm Adapter](../specs/SPEC-012-Intelligence-Ready-Algorithm-Adapter.md)
-- [SPEC-016 — Dynamic Calling Path and Organization Lifecycle](../specs/SPEC-016-Dynamic-Calling-Path-and-Organization-Lifecycle.md)
-- [EX-006 — Algorithm Solo versus Coordinated Algorithm Symphony](../examples/EX-006-Algorithm-Solo-versus-Coordinated-Algorithm-Symphony.md)
-- [EXT-006 — Autonomous Algorithm Refactoring Method Learning](../extensions/EXT-006-Autonomous-Algorithm-Refactoring-Method-Learning.md)
-- [EXT-014 — Toward an Open Ecology of Self-Evolving Intelligence Symphonies](../extensions/EXT-014-Toward-an-Open-Ecology-of-Self-Evolving-Intelligence-Symphonies.md)
+- [SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md](../specs/SPEC-012-Interaction-Driven-Language-Growth-and-Semantic-Qualification.md)
+- [SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md](../specs/SPEC-016-Recursive-Multi-System-Composition-and-Intelligence-Orchestration.md)
+- [EX-006-In-Situ-Computation-and-Three-Site-Intelligence-Growth-Lab.md](../examples/EX-006-In-Situ-Computation-and-Three-Site-Intelligence-Growth-Lab.md)
+- [EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md](../extensions/EXT-006-In-Situ-Computation-and-Multi-Site-Intelligence-Growth.md)
+- [EXT-014-Open-Ended-Intelligence-Evolution-and-DSMEI-Research-Outlook.md](../extensions/EXT-014-Open-Ended-Intelligence-Evolution-and-DSMEI-Research-Outlook.md)
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 
