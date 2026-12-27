@@ -227,13 +227,13 @@ The proposed implementation sequence is a deterministic two-system simulator, ty
 
 Planned companion assets:
 
-- [EX-015 — Residual-Driven Vocabulary and Semantic Growth](../examples/EX-015-Residual-Driven-Vocabulary-and-Semantic-Growth.md)
-- [EX-016 — Compositional Language and Third-System Inheritance](../examples/EX-016-Compositional-Language-and-Third-System-Inheritance.md)
-- [SPEC-011 — Echo Scoring, Grouping and Adaptive Recalling](../specs/SPEC-011-Echo-Scoring-Grouping-and-Adaptive-Recalling.md)
-- [SPEC-014 — Cross-System Intelligence Retention and Ownership](../specs/SPEC-014-Cross-System-Intelligence-Retention-and-Ownership.md)
-- [EXT-008 — Interaction-Driven Language Scaling and Meta-Language](../extensions/EXT-008-Interaction-Driven-Language-Scaling-and-Meta-Language.md)
-- [EXT-009 — Cross-System Consensus, Trust and Strategic Interaction](../extensions/EXT-009-Cross-System-Consensus-Trust-and-Strategic-Interaction.md)
-- [Research hypotheses](../research/TESTABLE-HYPOTHESES.md) and [evaluation protocol](../research/BENCHMARK-AND-EVALUATION-PROTOCOL.md).
+- [EX-015-End-to-End-DSMEI-Integrated-MVP-Lab.md](../examples/EX-015-End-to-End-DSMEI-Integrated-MVP-Lab.md)
+- [EX-016-Cross-Domain-DSMEI-Application-and-Algorithm-Refactoring-Lab.md](../examples/EX-016-Cross-Domain-DSMEI-Application-and-Algorithm-Refactoring-Lab.md)
+- [SPEC-011-Algorithm-Refactoring-and-Intelligence-Ready-Asset-Interface.md](../specs/SPEC-011-Algorithm-Refactoring-and-Intelligence-Ready-Asset-Interface.md)
+- [SPEC-014-Growing-Interaction-Protocol-and-Intelligence-Interoperability.md](../specs/SPEC-014-Growing-Interaction-Protocol-and-Intelligence-Interoperability.md)
+- [EXT-008-Intelligence-Responsibility-Discovery-and-Adaptive-Secondary-Structure-Evolution.md](../extensions/EXT-008-Intelligence-Responsibility-Discovery-and-Adaptive-Secondary-Structure-Evolution.md)
+- [EXT-009-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md](../extensions/EXT-009-Hybrid-Explicit-Implicit-Intelligence-and-Bidirectional-Distillation.md)
+- [Research hypotheses](../research/TESTABLE-HYPOTHESES.md) and [evaluation protocol](../research/BENCHMARK-DESIGN.md).
 
 ## 18. Conclusion
 
